@@ -1,0 +1,17 @@
+services:
+  app:
+    ports: !override
+      - "127.0.0.1:8503:8501"
+
+    environment:
+      AUTH_MODE: "local"
+      LOCAL_ROLE: "expert"
+      LOCAL_REVIEWER_ID: "expert_b"
+      LOCAL_USER_NAME: "Expert B"
+
+    volumes:
+      - ./local_test/expert_b/papers:/app/papers
+      - ./local_test/expert_b/results:/app/new_prompt/results
+      - ./local_test/expert_b/test_papers:/app/new_prompt/test_papers
+      - ./local_test/expert_b/ground_truth:/app/ground_truth
+      - ./local_test/expert_b/review_exchange:/app/review_exchange

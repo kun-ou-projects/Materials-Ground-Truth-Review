@@ -1,0 +1,10 @@
+services:
+  app:
+    ports: !override
+      - "127.0.0.1:8502:8501"
+    volumes:
+      - ./local_test/expert_a/papers:/app/papers
+      - ./local_test/expert_a/results:/app/new_prompt/results
+      - ./local_test/expert_a/test_papers:/app/new_prompt/test_papers
+      - ./local_test/expert_a/ground_truth:/app/ground_truth
+      - ./local_test/expert_a/review_exchange:/app/review_exchange

@@ -1,0 +1,2527 @@
+{
+    "M01 — TiSi-EHEA — P00 — As-cast — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "Pages 1 and 10 identify the prepared alloy as CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported for the prepared material. Page 4 reports Co17.5Cr17.5Fe17.5Ni34.5Ti6.5Si6.5 as a predicted theoretical eutectic composition for thermodynamic calculation, not as the composition of the experimental ingots. Table 1 reports phase-specific EDS compositions and is excluded from overall composition."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "M02 — TiSi-EHEA — P00 — As-cast — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The experimental alloy is identified as CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The composition Co17.5Cr17.5Fe17.5Ni34.5Ti6.5Si6.5 on page 4 is a predicted theoretical eutectic composition, not a reported experimental-ingot composition. Table 1 contains phase-specific compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            }
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2300"
+                        }
+                    }
+                },
+                {}
+            ],
+            "Properties_Mechanism_Source_Text": "As-cast TiSi-EHEA. Page 5 explicitly reports room-temperature compressive yield strength of 2280 MPa, approximately 1.1% plasticity, and approximately 643 HV hardness. Page 10 reports 643 HV and 1.1% in the conclusion. Figure 8b gives a plot-read peak engineering compressive stress of approximately 2300 MPa. Page 10 reports room-temperature compression specimens of Φ4 mm × 8 mm and a strain rate of 1 × 10−3 s−1. The height-to-diameter ratio is not explicitly reported. Vickers testing uses a reported load of 500 g, a holding time of 12 s, and an average over ten points. Compression and indentation remain separate testing records for the same as-cast material state. No plastic deformation mechanism is explicitly identified for either test."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "M03 — TiSi-EHEA — P00 — As-cast — HT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The experimental alloy is CoCrFeNi2(TiSi)0.7. Its numerical overall composition in at% is not explicitly reported. The numerical composition on page 4 belongs to a predicted theoretical eutectic composition used for thermodynamic calculation. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Testing_Temperature_C": 800,
+                        "Strain_Rate_per_s": 0.001
+                    },
+                    "Specimen_Geometry": {
+                        "Compression_Indentation_Specimen_Diameter_mm": 6,
+                        "Compression_Specimen_Height_mm": 9,
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈530",
+                            "Compressive_Yield_Strength_MPa": 510
+                        },
+                        "Ductility": {
+                            "Compressive_Ductility_%": ">50"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "In_Situ_Characterization": "Not Reported"
+                    }
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Pages 5 and 10 explicitly identify compression at 800 °C of the as-cast material, yield strength of 510 MPa, and deformation beyond 50% compressive strain without fracture. The actual fracture strain is not reported. Figure 8c gives a plot-read peak engineering stress of approximately 530 MPa. Page 10 reports Φ6 mm × 9 mm specimens and a strain rate of 1 × 10−3 s−1; the aspect ratio is not explicitly reported. Page 8 invokes viscous sliding at phase interfaces as an explanation of high-temperature interfacial softening in the comparison involving the as-cast and prolonged-annealed materials. Sliding is not directly observed, and mechanism dominance, activation sequence, and in-situ characterization are not reported."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "M04 — TiSi-EHEA — P01 — 700 °C × 12 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is identified as CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 numerical composition is a predicted theoretical eutectic composition. The page 5 Table 1 compositions are phase-specific EDS results for the 700 °C annealed specimen, not bulk composition."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 8a",
+                            "Type": "annotated"
+                        }
+                    ]
+                }
+            ]
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 0,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M05 — TiSi-EHEA — P01 — 700 °C × 12 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The experimental alloy is identified as CoCrFeNi2(TiSi)0.7. No numerical bulk composition in at% is explicitly reported. The page 4 composition is a theoretical prediction. Table 1 gives phase-specific EDS compositions for the 700 °C annealed specimen."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            }
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2100"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Mechanical_Properties/Strength/Ultimate_Compressive_Strength_MPa",
+                            "Figure": "Figure 8b",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                },
+                {},
+                {
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈490"
+                        },
+                        "Ductility": {
+                            "Compressive_Ductility_%": ">50"
+                        }
+                    }
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "All three testing records concern the same independently annealed 700 °C × 12 h material state. Room-temperature compression: Figure 8b gives approximately 2100 MPa peak engineering stress; no condition-specific yield strength or plastic compressive ductility is explicitly reported. Page 10 reports Φ4 mm × 8 mm specimens and 1 × 10−3 s−1. Vickers indentation: page 5 explicitly reports 735 HV; page 10 reports 500 g, 12 s, and ten measurement points. Figure 8a is annotated RT. Compression at 800 °C: page 5 explicitly reports 450 MPa yield strength and deformation beyond 50% compressive strain without fracture; Figure 8c gives approximately 490 MPa peak engineering stress. Page 10 reports Φ6 mm × 9 mm specimens and 1 × 10−3 s−1. Neither specimen aspect ratio is explicitly reported. Total engineering strain at a plotted terminal drop is not entered as plastic compressive ductility. No test-specific plastic deformation mechanism is explicitly identified for this annealed material."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 1,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/2",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M06 — TiSi-EHEA — P01 — 700 °C × 12 h annealed — HT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The experimental alloy is CoCrFeNi2(TiSi)0.7. Its numerical overall composition in at% is not explicitly reported. The composition on page 4 is a predicted theoretical eutectic composition. Table 1 reports phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Strain_Rate_per_s": 0.001
+                    },
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈490"
+                        },
+                        "Ductility": {
+                            "Compressive_Ductility_%": ">50"
+                        }
+                    }
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Page 5 explicitly reports compression at 800 °C of the independently 700 °C × 12 h annealed material, yield strength of 450 MPa, and deformation beyond 50% compressive strain without fracture. Actual fracture strain is not reported. Figure 8c gives approximately 490 MPa peak engineering stress. Page 10 reports Φ6 mm × 9 mm specimens and a strain rate of 1 × 10−3 s−1. The aspect ratio is not explicitly reported. Post-yield softening is reported, but no plastic-strain accommodation mechanism is explicitly identified for this condition. The page 8 viscous-sliding explanation concerns the as-cast versus 1100 °C × 360 h comparison."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "M07 — TiSi-EHEA — P02 — 800 °C × 12 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 numerical composition is a predicted theoretical composition; Table 1 compositions are phase-specific and characterize the 700 °C annealed sample."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 8a",
+                            "Type": "annotated"
+                        }
+                    ]
+                }
+            ]
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 0,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M08 — TiSi-EHEA — P02 — 800 °C × 12 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition is a predicted theoretical eutectic composition; Table 1 contains phase-specific compositions for the 700 °C annealed sample."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2380"
+                        }
+                    }
+                },
+                {}
+            ],
+            "Properties_Mechanism_Source_Text": "Both testing records concern the independently 800 °C × 12 h annealed material. Room-temperature compression: Figure 8b gives approximately 2380 MPa peak engineering stress. No condition-specific yield strength or plastic compressive ductility is explicitly reported. Page 10 reports Φ4 mm × 8 mm specimens and 1 × 10−3 s−1; no aspect ratio is explicitly reported. Vickers indentation: page 5 explicitly reports 687 HV; page 10 reports a 500 g load, 12 s hold, and an average over ten points. Figure 8a is annotated RT. No plastic deformation mechanism is explicitly identified for either test."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "M09 — TiSi-EHEA — P03 — 900 °C × 12 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 numerical composition is a predicted theoretical eutectic composition. Table 1 compositions are phase-specific and characterize the 700 °C annealed specimen."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 8a",
+                            "Type": "annotated"
+                        }
+                    ]
+                }
+            ]
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 0,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M10 — TiSi-EHEA — P03 — 900 °C × 12 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 numerical composition is a predicted theoretical composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Strain_Rate_per_s": 0.001
+                    },
+                    "Specimen_Geometry": {
+                        "Compression_Indentation_Specimen_Diameter_mm": 4,
+                        "Compression_Specimen_Height_mm": 8,
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2500"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "In_Situ_Characterization": "Not Reported"
+                    }
+                },
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": 660
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "In_Situ_Characterization": "Not Reported"
+                    }
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Both testing records concern the independently 900 °C × 12 h annealed material. Room-temperature compression: Figure 8b gives approximately 2500 MPa peak engineering stress. No condition-specific yield strength or plastic compressive ductility is explicitly reported. Page 10 reports Φ4 mm × 8 mm specimens and 1 × 10−3 s−1; no aspect ratio is explicitly reported. Vickers indentation: page 5 explicitly reports 660 HV; page 10 reports 500 g, 12 s, and averaging over ten points. Figure 8a is annotated RT. No plastic deformation mechanism or in-situ mechanism characterization is explicitly reported for either test."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "M11 — TiSi-EHEA — P04 — 1000 °C × 12 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. Its numerical overall composition in at% is not explicitly reported. The page 4 composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈577"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 8a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 8a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Figure 8a is annotated RT and gives approximately 577 HV for the independently 1000 °C × 12 h annealed specimen. No condition-specific numerical hardness is stated in the text. Page 10 reports Vickers testing with a 500 g load, a 12 s hold, and an average over ten points. No numerical indentation testing temperature, specimen geometry, or indentation plastic deformation mechanism is explicitly reported. Fault migration described during annealing is not an indentation deformation mechanism."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M12 — TiSi-EHEA — P04 — 1000 °C × 12 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition is a predicted theoretical eutectic composition. Table 1 gives phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2300"
+                        }
+                    }
+                },
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈577"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 8a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 8a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Both testing records concern the independently 1000 °C × 12 h annealed material. Figure 8b gives approximately 2300 MPa peak engineering compressive stress. The text does not explicitly report condition-specific yield strength or plastic compressive ductility. Page 10 reports room-temperature compression with Φ4 mm × 8 mm specimens and 1 × 10−3 s−1; no aspect ratio is explicitly reported. Figure 8a is annotated RT and gives approximately 577 HV for this annealing condition, matching the hardness assigned to M11. The 567 HV text value belongs to 1100 °C × 12 h, not this condition. Page 10 reports Vickers testing at 500 g for 12 s and an average over ten points. No plastic deformation mechanism is explicitly identified for either test."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M13 — TiSi-EHEA — P05 — 1100 °C × 12 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 numerical composition is a predicted theoretical composition. Table 1 contains phase-specific compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "Microstructure_Source_Text": "Page 3 explicitly states that the independently 1100 °C × 12 h annealed material contains FCC and M16Ti6Si7-type silicide and is free of precipitates. Page 2 identifies the silicide as complex cubic. At 1100 °C, the lamellar structure spheroidizes and the network structure fragments. Both retained eutectic constituents are represented in the matrix-phase slots; this does not assert that either is a continuous matrix. The silicide is not an annealing-induced precipitate. Condition-specific phase compositions, dimensions, and fractions are not reported."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "M14 — TiSi-EHEA — P05 — 1100 °C × 12 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "Microstructure_Source_Text": "Page 3 explicitly reports FCC and M16Ti6Si7-type silicide after independent annealing at 1100 °C for 12 h, together with spheroidization of the lamellar structure, fragmentation of the network structure, and absence of precipitates. Page 2 identifies the silicide as complex cubic. The two retained eutectic constituents are represented in the matrix-phase slots without inferring continuity or classifying the silicide as a precipitate. Post-compression characterization and condition-specific compositions, dimensions, and phase fractions are not reported."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2150"
+                        }
+                    }
+                },
+                {
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 8a",
+                            "Type": "annotated"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Both testing records concern the independently 1100 °C × 12 h annealed material. Page 5 explicitly reports plasticity of 3.9% and hardness of 567 HV at the high-temperature end of the 12 h annealing series; page 6 identifies 567 HV as the initial value of the 1100 °C duration series. Figure 8b gives approximately 2150 MPa peak engineering compressive stress. No condition-specific compressive yield strength is explicitly reported. Page 10 reports room-temperature compression specimens of Φ4 mm × 8 mm and 1 × 10−3 s−1; the aspect ratio is not explicitly reported. Figure 8a is annotated RT. Vickers testing uses 500 g, 12 s, and averaging over ten points. No plastic deformation mechanism is explicitly identified for either test."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 1,
+                "read_from_plot": 0,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M15 — TiSi-EHEA — P06 — 1100 °C × 24 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition belongs to a theoretical eutectic prediction. Table 1 contains phase-specific EDS compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "Microstructure_Source_Text": "Page 5 explicitly states that all independently annealed 1100 °C duration-series samples contain FCC and M16Ti6Si7-type silicide with unchanged structures. Page 2 identifies the silicide as complex cubic. Pages 5–6 describe further fragmentation of original network regions and significant spheroidization of original lamellar regions over 24–60 h, including 24 h. Both retained eutectic constituents are represented in the matrix-phase slots without inferring continuity or classifying the silicide as a precipitate. No distinct precipitate type, phase composition, dimension, or fraction is reported for 24 h."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈560"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Figure 13a is annotated RT and gives approximately 560 HV at the independently 1100 °C × 24 h annealed condition. No individual 24 h hardness is explicitly stated in the text. Page 10 reports a Vickers load of 500 g, holding time of 12 s, and averaging over ten points. The numerical testing temperature, indentation specimen dimensions, and indentation plastic deformation mechanism are not reported."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M16 — TiSi-EHEA — P06 — 1100 °C × 24 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 numerical composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "Page 5 explicitly reports FCC and M16Ti6Si7-type silicide with unchanged structures throughout the independently annealed 1100 °C duration series. Page 2 identifies the silicide as complex cubic. Pages 5–6 explicitly describe fragmentation and spheroidization over 24–60 h; Figure 10a corroborates these text-reported features and is not their primary source. Both retained eutectic constituents are represented in the matrix-phase slots without inferring continuity. No distinct precipitate type, phase composition, size, fraction, or post-compression characterization is reported for 24 h."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Strain_Rate_per_s": 0.001
+                    },
+                    "Specimen_Geometry": {
+                        "Compression_Indentation_Specimen_Diameter_mm": 4,
+                        "Compression_Specimen_Height_mm": 8
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2160"
+                        },
+                        "Ductility": {
+                            "Compressive_Ductility_%": "Not Reported"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Mechanical_Properties/Strength/Ultimate_Compressive_Strength_MPa",
+                            "Figure": "Figure 13b",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                },
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈560"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Both testing records concern the independently 1100 °C × 24 h annealed material. Figure 13b gives approximately 2160 MPa peak engineering compressive stress. The pooled text ranges of 1798–1957 MPa yield strength and 3.9–7.2% plasticity do not identify the 24 h values. Total engineering strain at the terminal drop is not substituted for plastic compressive ductility. Page 10 reports room-temperature compression with Φ4 mm × 8 mm specimens and 1 × 10−3 s−1; no aspect ratio is explicitly reported. Figure 13a is annotated RT and gives approximately 560 HV at 24 h. Page 10 reports Vickers testing at 500 g for 12 s, averaged over ten points. No plastic deformation mechanism is explicitly identified for either test."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 1,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M17 — TiSi-EHEA — P07 — 1100 °C × 36 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The composition on page 4 is a theoretical eutectic prediction. Table 1 contains phase-specific EDS compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "Microstructure_Source_Text": "Page 5 reports FCC and M16Ti6Si7-type silicide with unchanged structures throughout the independently annealed 1100 °C duration series. Page 2 identifies the silicide as complex cubic. Pages 5–6 describe fragmentation of original network regions and spheroidization of original lamellar regions over 24–60 h, including 36 h. Both retained eutectic constituents are represented in the matrix-phase slots without inferring continuity. No distinct precipitate type or condition-specific phase composition, size, or fraction is reported."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈555"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Figure 13a is annotated RT and gives approximately 555 HV at the independently 1100 °C × 36 h annealed condition. The text does not separately state the 36 h hardness. Page 10 reports a Vickers load of 500 g, holding time of 12 s, and averaging over ten points. The numerical testing temperature, indentation geometry, and indentation plastic deformation mechanism are not reported."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M18 — TiSi-EHEA — P07 — 1100 °C × 36 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "Microstructure_Source_Text": "Page 5 reports FCC and M16Ti6Si7-type silicide with unchanged structures throughout the independently annealed 1100 °C duration series. Page 2 identifies the silicide as complex cubic. Pages 5–6 describe fragmentation and spheroidization over 24–60 h, including 36 h. Both retained eutectic constituents are represented in the matrix-phase slots without inferring continuity or classifying the silicide as a precipitate. Condition-specific phase compositions, sizes, fractions, and post-compression characterization are not reported."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2100"
+                        },
+                        "Ductility": {
+                            "Compressive_Ductility_%": "Not Reported"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Mechanical_Properties/Strength/Ultimate_Compressive_Strength_MPa",
+                            "Figure": "Figure 13b",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                },
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈555"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Both testing records concern the independently 1100 °C × 36 h annealed material. Figure 13b gives approximately 2100 MPa peak engineering compressive stress. The pooled text ranges of yield strength and plasticity do not identify the 36 h values. Total engineering strain at the terminal drop is not substituted for plastic compressive ductility. Page 10 reports room-temperature compression with Φ4 mm × 8 mm specimens and 1 × 10−3 s−1; no aspect ratio is explicitly reported. Figure 13a is annotated RT and gives approximately 555 HV at 36 h. Page 10 reports Vickers testing at 500 g for 12 s and averaging over ten points. No plastic deformation mechanism is explicitly identified for either test."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 1,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M19 — TiSi-EHEA — P08 — 1100 °C × 60 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "Microstructure_Source_Text": "Page 5 reports FCC and M16Ti6Si7-type silicide with unchanged structures throughout the independently annealed 1100 °C duration series. Page 2 identifies the silicide as complex cubic. Pages 5–6 describe further fragmentation of original network regions and significant spheroidization of original lamellar regions over 24–60 h. Both retained eutectic constituents are represented in the matrix-phase slots without inferring continuity or classifying the silicide as a precipitate. No distinct precipitate type or condition-specific phase composition, size, or fraction is reported for 60 h."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈548"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Figure 13a is annotated RT and gives approximately 548 HV at the independently 1100 °C × 60 h annealed condition. No individual 60 h hardness is explicitly stated in the text. Page 10 reports a Vickers load of 500 g, holding time of 12 s, and averaging over ten points. The numerical testing temperature, indentation geometry, and indentation plastic deformation mechanism are not reported."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M20 — TiSi-EHEA — P08 — 1100 °C × 60 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition belongs to a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "Microstructure_Source_Text": "Page 5 reports FCC and M16Ti6Si7-type silicide with unchanged structures throughout the independently annealed 1100 °C duration series. Page 2 identifies the silicide as complex cubic. Pages 5–6 explicitly describe fragmentation of original network regions and spheroidization of original lamellar regions over 24–60 h. Both retained eutectic constituents are represented in the matrix-phase slots without inferring continuity or treating the silicide as a precipitate. No distinct precipitate type, condition-specific composition, size, fraction, or post-compression characterization is reported for 60 h."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2130"
+                        }
+                    }
+                },
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈548"
+                        }
+                    }
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Both testing records concern the independently 1100 °C × 60 h annealed material. Figure 13b gives approximately 2130 MPa peak engineering compressive stress. The pooled text ranges of yield strength and plasticity do not identify the 60 h values. Total engineering strain at a terminal drop is not substituted for plastic compressive ductility. Page 10 reports room-temperature compression with Φ4 mm × 8 mm specimens and 1 × 10−3 s−1; no aspect ratio is explicitly reported. Figure 13a is annotated RT and gives approximately 548 HV at 60 h, matching M19. Page 10 reports Vickers testing at 500 g for 12 s, averaged over ten points. No plastic deformation mechanism is explicitly identified for either test."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "M21 — TiSi-EHEA — P09 — 1100 °C × 96 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 numerical composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": 540
+                        }
+                    }
+                }
+            ]
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "M22 — TiSi-EHEA — P09 — 1100 °C × 96 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The composition on page 4 is a theoretical eutectic prediction. Table 1 contains phase-specific EDS compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            }
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Strain_Rate_per_s": 0.001
+                    },
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2100"
+                        },
+                        "Ductility": {
+                            "Compressive_Ductility_%": "Not Reported"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Mechanical_Properties/Strength/Ultimate_Compressive_Strength_MPa",
+                            "Figure": "Figure 13b",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                },
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": 540
+                        }
+                    }
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Both testing records concern the independently 1100 °C × 96 h annealed material. Figure 13b gives approximately 2100 MPa peak engineering compressive stress. The pooled text ranges of yield strength and plasticity do not identify the 96 h values. Total engineering strain at a terminal drop is not substituted for plastic compressive ductility. Page 10 reports room-temperature compression with Φ4 mm × 8 mm specimens and 1 × 10−3 s−1; no aspect ratio is explicitly reported. Page 6 explicitly assigns 540 HV to reaching 96 h; therefore hardness is text-derived, not plot-derived. Page 10 reports Vickers testing at 500 g for 12 s and averaging over ten points. No plastic deformation mechanism is explicitly identified for either test."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 1,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M23 — TiSi-EHEA — P10 — 1100 °C × 144 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈540"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Figure 13a is annotated RT and gives approximately 540 HV at the independently 1100 °C × 144 h annealed condition. Page 6 explicitly assigns 540 HV to 96 h and describes subsequent stability, but does not separately state an exact 144 h value. Page 10 reports Vickers testing at 500 g for 12 s and averaging over ten points. Numerical testing temperature, indentation geometry, and indentation plastic deformation mechanism are not reported."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M24 — TiSi-EHEA — P10 — 1100 °C × 144 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "FCC phase",
+                "Matrix_1_Code": 8,
+                "Matrix_2_Name": "M₁₆Ti₆Si₇-type silicide — complex cubic",
+                "Matrix_2_Code": 17,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "Microstructure_Source_Text": "Page 5 explicitly reports FCC and M16Ti6Si7-type silicide with unchanged structures throughout the independently annealed 1100 °C duration series. Page 2 identifies the silicide as complex cubic. Pages 6 and 9 report complete eutectic coarsening by 96 h, followed by slower coarsening and only slight silicide growth, applicable to 144 h. Both retained eutectic constituents are represented in the matrix-phase slots without inferring continuity or classifying the silicide as a precipitate. No distinct precipitate type, condition-specific phase composition, size, fraction, or post-compression characterization is reported."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Strain_Rate_per_s": 0.001
+                    },
+                    "Specimen_Geometry": {
+                        "Compression_Indentation_Specimen_Diameter_mm": 4,
+                        "Compression_Specimen_Height_mm": 8
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2030"
+                        }
+                    }
+                },
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈540"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Both testing records concern the independently 1100 °C × 144 h annealed material. Figure 13b gives approximately 2030 MPa peak engineering compressive stress. The pooled text ranges of yield strength and plasticity do not identify the 144 h values. Total engineering strain at a terminal drop is not substituted for plastic compressive ductility. Page 10 reports room-temperature compression with Φ4 mm × 8 mm specimens and 1 × 10−3 s−1; no aspect ratio is explicitly reported. Figure 13a is annotated RT and gives approximately 540 HV at 144 h, matching M23. Page 10 reports Vickers testing at 500 g for 12 s and averaging over ten points. No plastic deformation mechanism is explicitly identified for either test."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M25 — TiSi-EHEA — P11 — 1100 °C × 204 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈542"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Figure 13a is annotated RT and gives approximately 542 HV at the independently 1100 °C × 204 h annealed condition. No individual 204 h hardness is explicitly stated in the text. Page 10 reports a Vickers load of 500 g, holding time of 12 s, and averaging over ten points. Numerical testing temperature, indentation geometry, and indentation plastic deformation mechanism are not reported."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M26 — TiSi-EHEA — P11 — 1100 °C × 204 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2100"
+                        }
+                    }
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Figure 13b gives approximately 2100 MPa peak engineering compressive stress for the independently 1100 °C × 204 h annealed material. The pooled text ranges of yield strength and plasticity do not identify the 204 h values. Total engineering strain at a terminal drop is not substituted for plastic compressive ductility. Page 10 reports room-temperature compression with Φ4 mm × 8 mm specimens and 1 × 10−3 s−1; no aspect ratio is explicitly reported. No plastic deformation mechanism is explicitly identified for this room-temperature test."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "M27 — TiSi-EHEA — P12 — 1100 °C × 276 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The composition on page 4 is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "microstructure": {
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "Page 5 reports FCC and M16Ti6Si7-type silicide with unchanged structures throughout the independently annealed 1100 °C duration series. Page 2 identifies the silicide as complex cubic. Pages 6 and 9 explicitly report complete eutectic coarsening by 96 h, followed by slower coarsening and only slight silicide growth, applicable to 276 h. Figure 10g corroborates this text-reported morphology and is not its primary source. Both retained eutectic constituents are represented in the matrix-phase slots without inferring continuity or treating the silicide as a precipitate. Condition-specific compositions, dimensions, and phase fractions are not reported."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈540"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Figure 13a is annotated RT and gives approximately 540 HV at the independently 1100 °C × 276 h annealed condition. The text explicitly assigns 540 HV to reaching 96 h and describes subsequent stability, but does not separately state an exact 276 h value. Page 10 reports Vickers testing at 500 g for 12 s, averaged over ten points. Numerical testing temperature, indentation geometry, and indentation plastic deformation mechanism are not reported."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M28 — TiSi-EHEA — P12 — 1100 °C × 276 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 numerical composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Testing_Temperature_C": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2140"
+                        }
+                    }
+                },
+                {
+                    "Testing_Conditions": {
+                        "Testing_Temperature_C": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈540"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Both testing records concern the independently 1100 °C × 276 h annealed material. Figure 13b gives approximately 2140 MPa peak engineering compressive stress. The pooled text ranges of yield strength and plasticity do not identify the 276 h values. Total engineering strain at a terminal drop is not substituted for plastic compressive ductility. Page 10 reports room-temperature compression with Φ4 mm × 8 mm specimens and 1 × 10−3 s−1; no numerical room temperature or aspect ratio is explicitly reported. Figure 13a is annotated RT and gives approximately 540 HV at 276 h. Page 10 reports Vickers testing at 500 g for 12 s and averaging over ten points. No plastic deformation mechanism is explicitly identified for either test."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M29 — TiSi-EHEA — P13 — 1100 °C × 360 h annealed — VH": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The composition on page 4 is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈540"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Figure 13a is annotated RT and gives approximately 540 HV at the independently 1100 °C × 360 h annealed condition. The text explicitly assigns 540 HV to reaching 96 h and describes subsequent stability, but does not separately state an exact 360 h value. Page 10 reports Vickers testing at 500 g for 12 s and averaging over ten points. Numerical testing temperature, indentation geometry, and indentation plastic deformation mechanism are not reported."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M30 — TiSi-EHEA — P13 — 1100 °C × 360 h annealed — RT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition belongs to a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Strain_Rate_per_s": 0.001
+                    },
+                    "Specimen_Geometry": {
+                        "Compression_Indentation_Specimen_Diameter_mm": 4,
+                        "Compression_Specimen_Height_mm": 8,
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈2100"
+                        },
+                        "Ductility": {
+                            "Compressive_Ductility_%": "Not Reported"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Mechanical_Properties/Strength/Ultimate_Compressive_Strength_MPa",
+                            "Figure": "Figure 13b",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                },
+                {
+                    "Testing_Conditions": {
+                        "Testing_Temperature_C": 800,
+                        "Strain_Rate_per_s": 0.001
+                    },
+                    "Specimen_Geometry": {
+                        "Compression_Indentation_Specimen_Diameter_mm": 6,
+                        "Compression_Specimen_Height_mm": 9,
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈720",
+                            "Compressive_Yield_Strength_MPa": 703
+                        },
+                        "Ductility": {
+                            "Compressive_Ductility_%": ">50"
+                        }
+                    }
+                },
+                {
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Hardness_HV": "≈540"
+                        }
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Testing_Conditions/Temperature_Category",
+                            "Figure": "Figure 13a",
+                            "Type": "annotated"
+                        },
+                        {
+                            "Field": "Mechanical_Properties/Strength/Hardness_HV",
+                            "Figure": "Figure 13a",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "All three testing records concern the same independently 1100 °C × 360 h annealed material state. Room-temperature compression: Figure 13b gives approximately 2100 MPa peak engineering stress. The pooled text ranges and conclusion do not explicitly assign an individual room-temperature yield strength or plasticity value to 360 h. Total engineering strain at the terminal drop is not substituted for plastic compressive ductility. Page 10 reports Φ4 mm × 8 mm specimens and 1 × 10−3 s−1. Compression at 800 °C: pages 7 and 10 explicitly report 703 MPa yield strength and deformation beyond 50% compressive strain without fracture; Figure 13c gives approximately 720 MPa peak engineering stress. Page 10 reports Φ6 mm × 9 mm specimens and 1 × 10−3 s−1. Neither specimen aspect ratio is explicitly reported. Page 8 invokes reduced viscous sliding at phase interfaces as an explanation for the improved high-temperature softening resistance; direct sliding observation, mechanism dominance, activation sequence, and in-situ characterization are not reported. Vickers indentation: Figure 13a is annotated RT and gives approximately 540 HV at 360 h. Page 10 reports 500 g, 12 s, and averaging over ten points. No indentation plastic deformation mechanism is explicitly identified."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 1,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/2",
+                "annotated": 1,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "Testing_Conditions/Temperature_Category"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ],
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        }
+    },
+    "M31 — TiSi-EHEA — P13 — 1100 °C × 360 h annealed — HT-C": {
+        "composition_processing": {
+            "Composition_at%": {
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "Cr": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported"
+            },
+            "Composition_Source_Text": "The prepared alloy is CoCrFeNi2(TiSi)0.7. No numerical overall composition in at% is explicitly reported. The page 4 composition is a predicted theoretical eutectic composition. Table 1 contains phase-specific EDS compositions."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Specimen_Geometry": {
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Compressive_Strength_MPa": "≈720"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    }
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Pages 7 and 10 explicitly identify compression at 800 °C of the independently 1100 °C × 360 h annealed material, yield strength of 703 MPa, and deformation beyond 50% compressive strain without fracture. The actual fracture strain is not reported. Figure 13c gives approximately 720 MPa peak engineering compressive stress. Page 10 reports Φ6 mm × 9 mm specimens and 1 × 10−3 s−1; the aspect ratio is not explicitly reported. Page 8 invokes viscous sliding at phase interfaces to explain high-temperature interfacial softening and states that eutectic coarsening relieves sliding. This is an authors' mechanistic explanation, not direct observation or an established dominant plasticity mechanism. Activation sequence, mechanism-identification characterization, and in-situ characterization are not explicitly reported."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "",
+            "Issues": []
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    }
+}

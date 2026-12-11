@@ -1,0 +1,34 @@
+# Paper datasets and PDF files
+/papers/
+/new_prompt/test_papers/
+*.pdf
+*.PDF
+
+# Sensitive credentials
+secrets.toml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# MongoDB storage
+mongodb_data/
+mongo_data/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db*:Zone.Identifier

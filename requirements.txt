@@ -1,0 +1,6 @@
+streamlit[auth,pdf]
+pymongo
+pandas
+pymupdf
+jsonschema
+plotly

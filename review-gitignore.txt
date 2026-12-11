@@ -1,0 +1,17 @@
+# Credentials and local environment
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+# Private research data
+*.pdf
+new_prompt/results/
+new_prompt/test_papers/
+papers/
+ground_truth/
+backups/
+*_validated.json
+*_ground_truth.json

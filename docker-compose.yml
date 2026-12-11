@@ -1,0 +1,69 @@
+
+services:
+
+  mongodb:
+
+    image: mongo:7.0
+
+    restart: unless-stopped
+
+    volumes:
+      - review_mongo_data:/data/db
+
+    healthcheck:
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - "db.adminCommand('ping').ok"
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+
+  app:
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    restart: unless-stopped
+
+    depends_on:
+      mongodb:
+        condition: service_healthy
+
+    ports:
+      - "127.0.0.1:8501:8501"
+
+    environment:
+
+      MONGODB_URI: "mongodb://mongodb:27017/"
+
+      DATABASE_NAME: "materials_review"
+
+      AUTH_MODE: "local"
+
+      LOCAL_ROLE: "${LOCAL_ROLE:-expert}"
+
+      LOCAL_REVIEWER_ID: "${LOCAL_REVIEWER_ID:-expert_a}"
+
+      LOCAL_USER_NAME: "${LOCAL_USER_NAME:-Expert A}"
+
+    volumes:
+
+      - ./papers:/app/papers
+
+      - ./new_prompt/results:/app/new_prompt/results
+
+      - ./new_prompt/test_papers:/app/new_prompt/test_papers
+
+      - ./ground_truth:/app/ground_truth
+
+      - ./review_exchange:/app/review_exchange
+
+
+volumes:
+
+  review_mongo_data:

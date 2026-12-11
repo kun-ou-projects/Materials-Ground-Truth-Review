@@ -1,0 +1,1530 @@
+{
+    "TiVNbTa—as-cast": {
+        "composition_processing": {
+            "Material": "TiVNbTa—as-cast",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "IGF, CID, DCPES: 0.136; ICP-OES: 0.03",
+                "Ti": "IGF, CID, DCPES: 24.6; ICP-OES: 24.6",
+                "V": "IGF, CID, DCPES: 26.2; ICP-OES: 26.7",
+                "Cr": "Not Reported",
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "IGF, CID, DCPES: 0.116; ICP-OES: 0.114",
+                "Nb": "IGF, CID, DCPES: 25.6; ICP-OES: 25.9",
+                "Mo": "Not Reported",
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": "IGF, CID, DCPES: 23; ICP-OES: 22.4",
+                "W": "Not Reported",
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": {
+                        "C": "IGF, CID, DCPES: 0.181; ICP-OES: 0.098",
+                        "N": "IGF, CID, DCPES: <0.0032; ICP-OES: 0.013",
+                        "O": "IGF, CID, DCPES: 0.091; ICP-OES: 0.039",
+                        "P": "IGF, CID, DCPES: 0.015; ICP-OES: <0.015",
+                        "S": "IGF, CID, DCPES: <0.0014; ICP-OES: 0.006"
+                    },
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Vacuum induction melting",
+                    "Atmosphere": "Vacuum during melting; inert environment during post-solidification cooling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Rapid cooling after melting/solidification; numerical cooling rate Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Raw elements supplied in slug and foil form; purity >99.95%; supplier Alfa Aesar; vacuum/chamber pressure Not Reported"
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": []
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Composition basis: shared ingot chemistry; as-cast-specific measurement Not Reported. The two bulk-composition measurements are retained separately because the paper does not designate either as preferred. No averaging or normalization has been performed. All concentrations in Table 2 are at.%. Others total is Not Reported for both measurement sets; an aggregate Others concentration is not explicitly reported, so individual values and detection limits are preserved without calculating a total. For both measurement sets, B, Al, Cr, Mn, Fe, Co, Ni, Mo, Tc, Ru, Rh, Hf, W, Re, Os, Ir, and Zr are Not Reported.\n“The chemistry of the final ingots was characterized using different techniques, inert gas fusion (IGF), combustion infrared detection (CID), and direct current plasma emission spectroscopy (DCPES) techniques as well as inductively coupled plasma optical emission spectrometry (ICP-OES). The final alloy compositions were comparable to the targeted compositions (Table 2).”\n“Table 2. Measured compositions of homogenized TiVNbTa ingots (21). Concentrations are in atomic %.”\nThe Fig. 2 EDX-map annotations and Fig. 4 precipitate/matrix analyses are not used as overall composition: bulk ingot measurements are available in Table 2, and local compositions are excluded.",
+            "Processing_Source_Text": "Five experimental conditions are mentioned. The as-cast condition is mentioned in the nanoindentation methods but has no sample ID in Table 1. Its reported condition is as-cast. No heat treatment is reported for this condition. Condition-specific sectioning is Not Reported. No hot or cold working or severe plastic deformation is listed. HIP is 0: no HIP reported.\nSynthesis is shared by all five conditions: “High-purity (>99.95%) raw elements in slug and foil form were obtained from Alfa Aesar. Ti-V-Nb-Ta RHEA samples were fabricated by vacuum induction melting and then rapidly cooled down in an inert environment to retain the high-temperature structure.”\nAs-cast condition: “Indentation hardness and modulus were measured in all the samples (as-cast, homogenized, and aged) to assess the hardness changes due to heat treatment.”\nUnassigned surface preparation and cleaning are retained here as source information only, not as processing assigned to the as-cast material or any other identified condition. The paper assigns these procedures to “selected samples for microstructural analysis” without specifying sample IDs. The order within the surface-preparation sequence is explicit, but its material-specific overall position is Not Reported, so no numerical Global_Step is assigned.\nSurface Treatment Step 1: Grinding; Global_Step: Not Reported; temperature or energy input: Not Reported; time, hr: Not Reported; process intensity/details: abrasive papers from 400 grit to 2500 grit; speed, mm/s: Not Reported; atmosphere or gas composition: Not Reported; pressure, MPa: Not Reported.\nSurface Treatment Step 2: Diamond-paste polishing; Global_Step: Not Reported; temperature or energy input: Not Reported; time, hr: Not Reported; process intensity/details: diamond paste from 3-μm to 1-μm grade; speed, mm/s: Not Reported; atmosphere or gas composition: Not Reported; pressure, MPa: Not Reported.\nSurface Treatment Step 3: Final colloidal-silica polishing; Global_Step: Not Reported; temperature or energy input: Not Reported; time, hr: Approximately 1; process intensity/details: colloidal silica with average particle size 90 nm; speed, mm/s: Not Reported; atmosphere or gas composition: Not Reported; pressure, MPa: Not Reported.\nUnassigned Other Post-processing Method: Ultrasonic cleaning. Applicable material IDs: Not Reported; selected polished specimens. Other Step: Not Reported at the material level. Global_Step: Not Reported. Time: 0.25 hr, reported as 15 min. Medium: Methanol. Relative order: After polishing. Temperature: Not Reported. Ultrasonic power/frequency: Not Reported. Purpose: Removal of residual colloidal silica and surface contamination.\n“Selected samples for microstructural analysis were ground with abrasive papers from 400 grit down to 2500 grit, followed by diamond paste polishing from 3- to 1-μm grade. Final polishing was performed using colloidal silica with an average particle size of 90 nm for approximately 1 hour. After polishing, the samples were ultrasonically cleaned in methanol for 15 min to remove residual colloidal silica and surface contamination.”\nMicroscopy-specific FIB preparation of TEM foils and APT needles is not treated as processing of the complete bulk material."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "Vacuum induction melting",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "Ti-V-Nb-Ta",
+                "Matrix_1_Code": 7,
+                "Matrix_2_Name": "None",
+                "Matrix_2_Code": 0,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "Material: TiVNbTa—as-cast\nProcessing_Condition: As-cast\nMicrostructural_Description: The introduction describes equiatomic Ti-V-Nb-Ta upon solidification as having a single-phase BCC microstructure with heterogeneous elemental distribution. This is a literature-supported statement, not a microstructural measurement specifically reported for the study's as-cast specimen.\nMatrix/Matrix_1_Crystal_Structure_Name: BCC\nMatrix/Matrix_2_Crystal_Structure_Name: None\nMatrix/Matrix_3_Crystal_Structure_Name: None\nFirst_Precipitate/Crystal_Structure_Name: None\nSecond_Precipitate/Crystal_Structure_Name: None\nThird_Precipitate/Crystal_Structure_Name: None\n\nPage 1, Introduction: “The equiatomic Ti-V-Nb-Ta alloy is one of the most attractive RHEAs, which solidifies as a single-phase body-centered cubic (BCC) microstructure with heterogeneous elemental distribution and exhibits excellent high-temperature strength and room-temperature ductility (13–17).”\n\nPage 9, Nanoindentation tests: “Indentation hardness and modulus were measured in all the samples (as-cast, homogenized, and aged) to assess the hardness changes due to heat treatment.” This confirms that an as-cast condition was included, but does not provide its microstructural measurements.\n\nCondition scope: The reported grain size greater than 150 μm, homogeneous elemental distribution, possible pores, and absence of secondary-phase precipitates apply to the homogenized condition, not the as-cast condition. Fig. 2 identifies TiVNbTa-1; Fig. 3 identifies TiVNbTa-1, TiVNbTa-2, and TiVNbTa-4; Figs. 4–6 concern aged material. Their microstructural data are therefore not assigned to the as-cast material. Fig. 7 contains calculated equilibrium phase fractions at 700°C, not as-cast measurements.\n\nPrecipitate codes of 0 denote unoccupied extraction slots because no precipitate types are reported for the as-cast condition; they do not represent a measured zero precipitate volume fraction."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Indentation — nanoindentation",
+                        "Strain_Rate_per_s": 0.05,
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Material scope: TiVNbTa—as-cast. The paper confirms nanoindentation testing of the as-cast material, but does not report its hardness, modulus, or plastic deformation mechanisms. Fig. 1 contains only homogenized and aged conditions, so its values are not assigned to the as-cast material.\n\nMaterial: TiVNbTa—as-cast.\n\nAdditional_Test_Details: {\"Instrument\": \"Agilent G200 nanoindenter\", \"Indenter\": \"Berkovich diamond tip\", \"Measurement_Method\": \"Continuous stiffness measurement (CSM)\", \"CSM_Frequency_Hz\": 45, \"Harmonic_Amplitude_nm\": 2, \"Poissons_Ratio_Used_in_Analysis\": 0.3, \"Number_of_Indentations_per_Sample\": 16, \"Indentation_Spacing\": \"40 μm\", \"Indentation_Footprint\": \"Equilateral triangle; approximately 85 μm² area; lateral length about 14 μm\", \"Indentation_Depth\": \"2 μm\", \"Depth_Interval_for_Averaging_Hardness_and_Modulus\": \"500–1900 nm\"}.\n\nAdditional property fields in the input: Nanoindentation_Hardness_GPa: Not Reported; Indentation_Elastic_Modulus_GPa: Not Reported.\n\nNanoindentation_Methods_Page_9: “Nanoindentation was carried out on an Agilent G200 nanoindenter with a Berkovich diamond indenter tip. Values of hardness and elastic modulus were measured using the continuous stiffness measurement (CSM) method (49), with an indentation strain rate at 0.05 s−1, a CSM frequency of 45 Hz, a harmonic amplitude of 2 nm, and the Poisson’s ratio of 0.3. An array of 16 indentations with a spacing of 40 μm was performed on each sample. Each indent covers an equilateral triangle area of approximately 85 μm2, with a lateral length of about 14 μm and a depth of 2 μm. Indentation hardness and modulus were measured in all the samples (as-cast, homogenized, and aged) to assess the hardness changes due to heat treatment. Hardness and modulus values presented are derived from the CSM data and averaged between depths of 500 and 1900 nm.”\n\nFigure_1_Caption_Page_2: “Fig. 1. Nanoindentation hardness. Samples after different heat treatments are described in Table 1.”\n\nCondition_Assignment: Table 1 identifies TiVNbTa-1 as homogenized at 1200°C for 7 days, TiVNbTa-2 as homogenized and then aged at 700°C for 1 day, TiVNbTa-3 as homogenized and then aged at 700°C for 5 days, and TiVNbTa-4 as homogenized and then aged at 700°C for 40 days. These are the four conditions plotted in Fig. 1; no as-cast condition is plotted.\n\nExtraction_Notes: The testing temperature and bulk specimen dimensions are not specified for the as-cast nanoindentation condition. The reported indentation footprint and depth describe the indent, not the bulk specimen geometry. Poisson’s ratio 0.3 is reported as an input to the nanoindentation analysis, not as a measured as-cast property. The introductory literature values are not assigned to this record because they are not explicitly linked to the present as-cast specimen. The Orowan-looping model concerns the aged TiVNbTa-4 material and is not assigned to the as-cast condition."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "TiVNbTa-1": {
+        "composition_processing": {
+            "Material": "TiVNbTa-1",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "IGF, CID, DCPES: 0.136; ICP-OES: 0.03",
+                "Ti": "IGF, CID, DCPES: 24.6; ICP-OES: 24.6",
+                "V": "IGF, CID, DCPES: 26.2; ICP-OES: 26.7",
+                "Cr": "Not Reported",
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "IGF, CID, DCPES: 0.116; ICP-OES: 0.114",
+                "Nb": "IGF, CID, DCPES: 25.6; ICP-OES: 25.9",
+                "Mo": "Not Reported",
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": "IGF, CID, DCPES: 23; ICP-OES: 22.4",
+                "W": "Not Reported",
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": {
+                        "C": "IGF, CID, DCPES: 0.181; ICP-OES: 0.098",
+                        "N": "IGF, CID, DCPES: <0.0032; ICP-OES: 0.013",
+                        "O": "IGF, CID, DCPES: 0.091; ICP-OES: 0.039",
+                        "P": "IGF, CID, DCPES: 0.015; ICP-OES: <0.015",
+                        "S": "IGF, CID, DCPES: <0.0014; ICP-OES: 0.006"
+                    },
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Vacuum induction melting",
+                    "Atmosphere": "Vacuum during melting; inert environment during post-solidification cooling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Rapid cooling after melting/solidification; numerical cooling rate Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Raw elements supplied in slug and foil form; purity >99.95%; supplier Alfa Aesar; vacuum/chamber pressure Not Reported"
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 1,
+                            "Type": "Homogenization",
+                            "Temperature_C": 1200,
+                            "Holding_Time_hr": 168,
+                            "Cooling_Method": "Rapid cooling in an inert environment",
+                            "Heating_Rate_C_per_s": "Not Reported",
+                            "Cooling_Rate_C_per_s": "Not Reported"
+                        }
+                    ],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": []
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Composition basis: measured homogenized ingot chemistry, Table 2. The two bulk-composition measurements are retained separately because the paper does not designate either as preferred. No averaging or normalization has been performed. All concentrations in Table 2 are at.%. Others total is Not Reported for both measurement sets; an aggregate Others concentration is not explicitly reported, so individual values and detection limits are preserved without calculating a total. For both measurement sets, B, Al, Cr, Mn, Fe, Co, Ni, Mo, Tc, Ru, Rh, Hf, W, Re, Os, Ir, and Zr are Not Reported.\n“The chemistry of the final ingots was characterized using different techniques, inert gas fusion (IGF), combustion infrared detection (CID), and direct current plasma emission spectroscopy (DCPES) techniques as well as inductively coupled plasma optical emission spectrometry (ICP-OES). The final alloy compositions were comparable to the targeted compositions (Table 2).”\n“Table 2. Measured compositions of homogenized TiVNbTa ingots (21). Concentrations are in atomic %.”\nThe Fig. 2 EDX-map annotations and Fig. 4 precipitate/matrix analyses are not used as overall composition: bulk ingot measurements are available in Table 2, and local compositions are excluded.",
+            "Processing_Source_Text": "Table 1 identifies “TiVNbTa-1”: “Homogenized at 1200°C for 7 days”. Holding time is expressed in hours by unit conversion: 7 days = 168 hr. Homogenization was intended to eliminate microchemical segregation from solidification. Condition-specific sectioning is Not Reported for TiVNbTa-1. No hot or cold working or severe plastic deformation is listed. HIP is 0: no HIP reported.\nSynthesis, shared by all five conditions: “High-purity (>99.95%) raw elements in slug and foil form were obtained from Alfa Aesar. Ti-V-Nb-Ta RHEA samples were fabricated by vacuum induction melting and then rapidly cooled down in an inert environment to retain the high-temperature structure.”\n“After solidification, the ingots were homogenized for 7 days at 1200°C, followed by rapid cooling in an inert environment, to eliminate any microchemical segregation generated during solidification from the liquid state.”\n“Indentation hardness and modulus were measured in all the samples (as-cast, homogenized, and aged) to assess the hardness changes due to heat treatment.”\nSurface preparation and cleaning were assigned only to selected samples for microstructural analysis, with sample IDs Not Reported, and are not assumed to apply to this material. Their complete unassigned details are retained in the Processing_Source_Text of TiVNbTa—as-cast. Microscopy-specific FIB preparation of TEM foils and APT needles is not treated as processing of the complete bulk material."
+        },
+        "processing_route": {
+            "Route": [
+                {
+                    "Global_Step": 1,
+                    "Category": "Heat_Treatment",
+                    "Category_Step": 1,
+                    "Type": "Homogenization"
+                }
+            ],
+            "Route_String": "Vacuum induction melting → Homogenization",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "Ti-V-Nb-Ta",
+                "Matrix_1_Code": 7,
+                "Matrix_2_Name": "None",
+                "Matrix_2_Code": 0,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": ">150 μm",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "Material: TiVNbTa-1\nProcessing_Condition: Homogenized at 1200°C for 7 days, followed by rapid cooling in an inert environment\nMatrix_1_Structure_Name: BCC\nMatrix_2_Structure_Name: None\nMatrix_3_Structure_Name: None\nElemental_Distribution: Fully homogeneous elemental distribution\nPrecipitates — Presence: Samples were observed to be free of secondary phase precipitates\nFirst_Precipitate — Crystal_Structure_Name: None\nSecond_Precipitate — Crystal_Structure_Name: None\nThird_Precipitate — Crystal_Structure_Name: None\nPossible_Pores: The authors state that black dots in the SEM image and EBSD maps likely originate from pores rather than secondary phases; no obvious aggregation of alloying elements was seen in the EDX maps.\nInterstitial_Impurities: O and N impurities in the homogenized sample initially occupy interstitial sites.\nLocation: Page 2, Microstructure section; referring to Fig. 2\nText: After homogenization at 1200°C for 7 days, the Ti-V-Nb-Ta sample exhibits a single-phase BCC structure with a fully homogeneous elemental distribution and a grain size greater than 150 μm, Fig. 2.\nLocation: Page 2, Microstructure section; referring to Fig. 2\nText: The black dots in the scanning electron microscopy (SEM) image and the electron backscatter diffraction (EBSD) maps (Fig. 2) likely originate from the pores in the alloy rather than any secondary phases because no obvious aggregation of alloying elements can be seen from the energy-dispersive x-ray (EDX) maps.\nLocation: Page 2, Microstructure section; referring to Fig. 3A\nText: Under the homogenized condition (TiVNbTa-1), samples were observed to be free of secondary phase precipitates.\nLocation: Page 8, Discussion\nText: Impurity elements such as O and N in the homogenized sample initially occupy the interstitial sites and substantially strengthen the homogenized sample.\nExtraction_Notes: Grain size is retained in μm exactly as reported. No features were measured or independently identified from micrographs. Microstructural observations for aged samples TiVNbTa-2, TiVNbTa-3, and TiVNbTa-4 are not assigned to TiVNbTa-1."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Indentation — nanoindentation",
+                        "Strain_Rate_per_s": 0.05,
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "../../Properties_Mechanism_Source_Text",
+                            "Figure": "Fig. 1",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "TiVNbTa-1 — mechanical properties and plastic deformation mechanisms\n\nMaterial: TiVNbTa-1.\nOne nanoindentation testing condition is reported for TiVNbTa-1, homogenized at 1200°C for 7 days. The testing temperature is not specified. Nanoindentation hardness and modulus are retained separately from Vickers hardness and explicitly identified Young’s modulus; no conversions are performed.\n\nProperties without dedicated schema fields:\nNanoindentation Hardness (GPa): 5.05.\nNanoindentation Elastic Modulus (GPa): Approximately 144.5 GPa.\nFigure-derived value: Mechanical_Properties.Elasticity.Nanoindentation Elastic Modulus (GPa); Figure: Fig. 1; Type: read_from_plot. This nanoindentation modulus is retained in Properties_Mechanism_Source_Text, not in Youngs_Modulus_GPa.\n\nAdditional_Test_Details:\nInstrument: Agilent G200 nanoindenter.\nIndenter: Berkovich diamond tip.\nMeasurement Method: Continuous stiffness measurement (CSM).\nCSM Frequency: 45 Hz.\nHarmonic Amplitude: 2 nm.\nPoisson's Ratio Used in Analysis: 0.3; analysis input, not a measured property.\nNumber of Indentations per Sample: 16.\nIndentation Spacing: 40 μm.\nIndent Footprint: Equilateral triangle; approximately 85 μm².\nIndent Lateral Length: About 14 μm.\nIndentation Depth: 2 μm.\nDepth Interval Used to Average Hardness and Modulus: 500–1900 nm.\n\nProperties_Mechanism_Source_Text entries:\nLocation: Page 2, Results — Nanoindentation hardness and modulus\nText: The homogenized Ti-V-Nb-Ta exhibits a hardness of 5.05 GPa, which is comparable to some conventional structural materials, such as 301SS (24).\n\nLocation: Page 2, Table 1\nText: TiVNbTa-1: Homogenized at 1200°C for 7 days.\n\nLocation: Page 2, Fig. 1\nText: The blue Modulus bar for TiVNbTa-1 reads approximately 144.5 GPa against the right-hand Modulus (GPa) axis. No numerical modulus annotation is printed.\n\nLocation: Page 9, Materials and Methods — Nanoindentation tests\nText: Nanoindentation was carried out on an Agilent G200 nanoindenter with a Berkovich diamond indenter tip. Values of hardness and elastic modulus were measured using the continuous stiffness measurement (CSM) method (49), with an indentation strain rate at 0.05 s−1, a CSM frequency of 45 Hz, a harmonic amplitude of 2 nm, and the Poisson’s ratio of 0.3.\n\nLocation: Page 9, Materials and Methods — Nanoindentation tests\nText: An array of 16 indentations with a spacing of 40 μm was performed on each sample. Each indent covers an equilateral triangle area of approximately 85 μm2, with a lateral length of about 14 μm and a depth of 2 μm.\n\nLocation: Page 9, Materials and Methods — Nanoindentation tests\nText: Indentation hardness and modulus were measured in all the samples (as-cast, homogenized, and aged) to assess the hardness changes due to heat treatment. Hardness and modulus values presented are derived from the CSM data and averaged between depths of 500 and 1900 nm.\n\nLocation: Page 8, Discussion\nText: Impurity elements such as O and N in the homogenized sample initially occupy the interstitial sites and substantially strengthen the homogenized sample.\n\nExtraction_Notes:\n1. The indentation testing temperature is not reported; homogenization and aging temperatures are not testing temperatures.\n2. The reported 5.05 GPa hardness is nanoindentation hardness, not Vickers hardness.\n3. The modulus is retained as nanoindentation elastic modulus, matching the reported measurement description; it is not relabeled as an explicitly reported Young's modulus.\n4. The Poisson's ratio of 0.3 is stated among nanoindentation analysis parameters, not as a measured property.\n5. Indent footprint dimensions describe the impression, not the bulk specimen geometry.\n6. The square dimensions reported in the Materials section concern specimens sectioned for subsequent thermal aging and are not explicitly assigned to the TiVNbTa-1 indentation specimen.\n7. Interstitial solid-solution strengthening is discussed for the homogenized sample, but no mechanism accommodating plastic strain during its indentation test is explicitly identified.\n8. Orowan looping calculations concern TiVNbTa-4 and are not assigned to TiVNbTa-1.\n9. Strength and ductility values cited from earlier studies in the Introduction are not assigned to the present TiVNbTa-1 specimen."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 1,
+                "unresolved": [
+                    "../../Properties_Mechanism_Source_Text"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "TiVNbTa-2": {
+        "composition_processing": {
+            "Material": "TiVNbTa-2",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "IGF, CID, DCPES: 0.136; ICP-OES: 0.03",
+                "Ti": "IGF, CID, DCPES: 24.6; ICP-OES: 24.6",
+                "V": "IGF, CID, DCPES: 26.2; ICP-OES: 26.7",
+                "Cr": "Not Reported",
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "IGF, CID, DCPES: 0.116; ICP-OES: 0.114",
+                "Nb": "IGF, CID, DCPES: 25.6; ICP-OES: 25.9",
+                "Mo": "Not Reported",
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": "IGF, CID, DCPES: 23; ICP-OES: 22.4",
+                "W": "Not Reported",
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": {
+                        "C": "IGF, CID, DCPES: 0.181; ICP-OES: 0.098",
+                        "N": "IGF, CID, DCPES: <0.0032; ICP-OES: 0.013",
+                        "O": "IGF, CID, DCPES: 0.091; ICP-OES: 0.039",
+                        "P": "IGF, CID, DCPES: 0.015; ICP-OES: <0.015",
+                        "S": "IGF, CID, DCPES: <0.0014; ICP-OES: 0.006"
+                    },
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Vacuum induction melting",
+                    "Atmosphere": "Vacuum during melting; inert environment during post-solidification cooling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Rapid cooling after melting/solidification; numerical cooling rate Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Raw elements supplied in slug and foil form; purity >99.95%; supplier Alfa Aesar; vacuum/chamber pressure Not Reported"
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 1,
+                            "Type": "Homogenization",
+                            "Temperature_C": 1200,
+                            "Holding_Time_hr": 168,
+                            "Cooling_Method": "Rapid cooling in an inert environment",
+                            "Heating_Rate_C_per_s": "Not Reported",
+                            "Cooling_Rate_C_per_s": "Not Reported"
+                        },
+                        {
+                            "Step": 2,
+                            "Global_Step": 3,
+                            "Type": "Thermal aging",
+                            "Temperature_C": 700,
+                            "Holding_Time_hr": 24,
+                            "Cooling_Method": "Not Reported",
+                            "Heating_Rate_C_per_s": "Not Reported",
+                            "Cooling_Rate_C_per_s": "Not Reported"
+                        }
+                    ],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 2,
+                            "Method": "Sectioning",
+                            "Parameters": {
+                                "Specimen shape": "Square",
+                                "Thickness": "3–5 mm",
+                                "Side length": "approximately 5 mm",
+                                "Sectioning technique": "Not Reported",
+                                "Temperature": "Not Reported",
+                                "Time": "Not Reported",
+                                "Speed": "Not Reported"
+                            }
+                        }
+                    ]
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Composition basis: shared parent-ingot chemistry; aged-specific overall measurement Not Reported. The two bulk-composition measurements are retained separately because the paper does not designate either as preferred. No averaging or normalization has been performed. All concentrations in Table 2 are at.%. Others total is Not Reported for both measurement sets; an aggregate Others concentration is not explicitly reported, so individual values and detection limits are preserved without calculating a total. For both measurement sets, B, Al, Cr, Mn, Fe, Co, Ni, Mo, Tc, Ru, Rh, Hf, W, Re, Os, Ir, and Zr are Not Reported.\n“The chemistry of the final ingots was characterized using different techniques, inert gas fusion (IGF), combustion infrared detection (CID), and direct current plasma emission spectroscopy (DCPES) techniques as well as inductively coupled plasma optical emission spectrometry (ICP-OES). The final alloy compositions were comparable to the targeted compositions (Table 2).”\n“Table 2. Measured compositions of homogenized TiVNbTa ingots (21). Concentrations are in atomic %.”\nThe Fig. 2 EDX-map annotations and Fig. 4 precipitate/matrix analyses are not used as overall composition: bulk ingot measurements are available in Table 2, and local compositions are excluded.",
+            "Processing_Source_Text": "Table 1 identifies “TiVNbTa-2”: “Homogenized and then aged at 700°C for 1 day”. Holding times are expressed in hours by unit conversion: homogenization for 7 days = 168 hr; aging for 1 day = 24 hr. Global_Step 2 is the explicitly reported sectioning between homogenization and aging. Thermal-aging specimens were encapsulated in a quartz tube under vacuum. No hot or cold working or severe plastic deformation is listed. HIP is 0: no HIP reported.\nSynthesis, shared by all five conditions: “High-purity (>99.95%) raw elements in slug and foil form were obtained from Alfa Aesar. Ti-V-Nb-Ta RHEA samples were fabricated by vacuum induction melting and then rapidly cooled down in an inert environment to retain the high-temperature structure.”\n“After solidification, the ingots were homogenized for 7 days at 1200°C, followed by rapid cooling in an inert environment, to eliminate any microchemical segregation generated during solidification from the liquid state.”\n“The homogenized material was then sectioned into squares with a thickness of 3 to 5 mm and a side length of approximately 5 mm, which were then encapsulated in a quartz tube under vacuum for thermal aging heat treatment.”\n“To evaluate the long-term thermal stability of the equimolar Ti-V-Nb-Ta alloy, homogenized Ti-V-Nb-Ta samples were aged for 1, 5, and 40 days at 700°C…”\n“Indentation hardness and modulus were measured in all the samples (as-cast, homogenized, and aged) to assess the hardness changes due to heat treatment.”\nSurface preparation and cleaning were assigned only to selected samples for microstructural analysis, with sample IDs Not Reported, and are not assumed to apply to this material. Their complete unassigned details are retained in the Processing_Source_Text of TiVNbTa—as-cast. Microscopy-specific FIB preparation of TEM foils and APT needles is not treated as processing of the complete bulk material."
+        },
+        "processing_route": {
+            "Route": [
+                {
+                    "Global_Step": 1,
+                    "Category": "Heat_Treatment",
+                    "Category_Step": 1,
+                    "Type": "Homogenization"
+                },
+                {
+                    "Global_Step": 2,
+                    "Category": "Other_Post_Processing",
+                    "Category_Step": 1,
+                    "Type": "Sectioning"
+                },
+                {
+                    "Global_Step": 3,
+                    "Category": "Heat_Treatment",
+                    "Category_Step": 2,
+                    "Type": "Thermal aging"
+                }
+            ],
+            "Route_String": "Vacuum induction melting → Homogenization → Sectioning → Thermal aging",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "Ti-V-Nb-Ta solid-solution matrix",
+                "Matrix_1_Code": 7,
+                "Matrix_2_Name": "None",
+                "Matrix_2_Code": 0,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "Grain-boundary α-Ti precipitates",
+                "Classification_Code": 10,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "Table 1, page 2: “TiVNbTa-2”: “Homogenized and then aged at 700°C for 1 day”.\n\nMicrostructure, page 2: “After homogenization at 1200°C for 7 days, the Ti-V-Nb-Ta sample exhibits a single-phase BCC structure with a fully homogeneous elemental distribution and a grain size greater than 150 μm, Fig. 2.”\n\nMicrostructure, page 2: “When aged at 700°C, the grain morphology and alloying elements distribution were not observed to exhibit obvious changes at the submicrometer scale even after 40 days (fig. S1).”\n\nMicrostructure, page 2: “Under the homogenized condition (TiVNbTa-1), samples were observed to be free of secondary phase precipitates. Under the 1-day aging condition (TiVNbTa-2), a few precipitates are seen to nucleate at grain boundaries (Fig. 3B). Upon further aging, in addition to grain boundary precipitates, precipitation also occurs within the grains (Fig. 3C).”\n\nMicrostructure, page 3: “APT was also used to analyze the content of major interstitials in the matrix, e.g., 1.12 to 1.3 at % (C, N, and O) in the 1-day aged sample (TiVNbTa-2) decreases to 0.56 to 0.64 at % in the 40-day aged sample (TiVNbTa-4) (table S1).”\n\nDiscussion, page 5: “Grain boundary α-Ti precipitates are observed to nucleate initially, followed by the formation of intragranular precipitates and the emergence of PFZs adjacent to the grain boundaries.”\n\nDiscussion, page 5: “The precipitation, at the boundaries or intragranular, all undergoes the Burgers relationship with (0002)HCP ǁ {110}BCC and [11̅20]HCP ǁ <111>BCC.”\n\nAdditional input information:\nMaterial: TiVNbTa-2\nProcessing_Condition: Homogenized at 1200°C for 7 days, then aged at 700°C for 1 day\nMatrix_1_Crystal_Structure: BCC\nFirst_Precipitate/Crystal_Structure_Name: HCP\nFirst_Precipitate/Location: Grain boundaries\nFirst_Precipitate/Qualitative_Observation: A few precipitates are observed to nucleate at grain boundaries.\nSecond_Precipitate/Crystal_Structure_Name: None\nThird_Precipitate/Crystal_Structure_Name: None\n\nAdditional_Reported_Features:\nMatrix_Interstitial_Content: Combined C, N, and O content: 1.12–1.3 at% by APT in TiVNbTa-2.\nGrain_Morphology_and_Elemental_Distribution: The authors report no obvious changes in grain morphology or alloying-element distribution at the submicrometer scale during aging at 700°C, even after 40 days.\n\nExtraction_Notes:\n1. The α-Ti designation for the initially nucleating grain-boundary precipitates is explicitly given in the discussion. The authors describe boundary and intragranular precipitation generally as HCP precipitation in a BCC matrix. Detailed TKD phase identification is presented for TiVNbTa-4, not as a separate measurement on TiVNbTa-2.\n2. The grain size greater than 150 μm is explicitly reported for the homogenized condition, not quantitatively for TiVNbTa-2; it is therefore not transferred to the aged-condition grain-size field.\n3. The approximately 3% precipitate volume fraction, precipitate-free-zone width, distinct intragranular morphologies, precipitate dimensions, and measured precipitate compositions reported for TiVNbTa-4 are not assigned to TiVNbTa-2.\n4. The matrix interstitial concentration is retained as composition information, not converted into a point-defect density. The calculated approximately 17.6% reduction in lattice distortion compares model compositions and does not provide an absolute lattice-distortion value for TiVNbTa-2."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Indentation — nanoindentation",
+                        "Strain_Rate_per_s": 0.05,
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Specimen shape: Square; Specimen thickness: 3–5 mm; Specimen side length: Approximately 5 mm; Indentation footprint: Equilateral triangle; Indentation footprint area: Approximately 85 μm²; Indentation footprint lateral length: About 14 μm; Indentation depth: 2 μm."
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "../../Properties_Mechanism_Source_Text",
+                            "Figure": "Fig. 1",
+                            "Type": "read_from_plot"
+                        },
+                        {
+                            "Field": "../../Properties_Mechanism_Source_Text",
+                            "Figure": "Fig. 1",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "TiVNbTa-2 — Testing-condition record.\n\nMaterial: TiVNbTa-2. The material was homogenized at 1200°C for 7 days and aged at 700°C for 1 day. 700°C is the aging temperature; the nanoindentation testing temperature is not reported.\n\nAdditional_Test_Details:\nInstrument: Agilent G200 nanoindenter.\nIndenter: Berkovich diamond tip.\nMeasurement method: Continuous stiffness measurement (CSM).\nCSM frequency: 45 Hz.\nHarmonic amplitude: 2 nm.\nPoisson's ratio used in analysis: 0.3.\nNumber of indentations per sample: 16.\nIndentation spacing: 40 μm.\nDepth interval used to average hardness and modulus: 500–1900 nm.\n\nProperties without corresponding schema keys:\nNanoindentation hardness (GPa): 5.0 GPa. Original figure-derived field: Mechanical_Properties.Strength.Nanoindentation hardness (GPa); Figure: Fig. 1; Type: read_from_plot.\nNanoindentation elastic modulus (GPa): 146 GPa. Original figure-derived field: Mechanical_Properties.Elasticity.Nanoindentation elastic modulus (GPa); Figure: Fig. 1; Type: read_from_plot.\n\nProperties_Mechanism_Source_Text supplied in the input:\nTable 1: TiVNbTa-2 — “Homogenized and then aged at 700°C for 1 day”.\nPage 2: “Sample codes and nanoindentation hardness and modulus results for specimens subjected to different heat treatments are summarized in Table 1 and Fig. 1, respectively.”\nFig. 1 caption: “Nanoindentation hardness. Samples after different heat treatments are described in Table 1.” The TiVNbTa-2 bars give 5.0 GPa hardness and 146 GPa modulus when read against their respective axes.\nPage 8: “The homogenized material was then sectioned into squares with a thickness of 3 to 5 mm and a side length of approximately 5 mm, which were then encapsulated in a quartz tube under vacuum for thermal aging heat treatment.”\nPage 9: “Nanoindentation was carried out on an Agilent G200 nanoindenter with a Berkovich diamond indenter tip.”\nPage 9: “Values of hardness and elastic modulus were measured using the continuous stiffness measurement (CSM) method (49), with an indentation strain rate at 0.05 s−1, a CSM frequency of 45 Hz, a harmonic amplitude of 2 nm, and the Poisson’s ratio of 0.3.”\nPage 9: “An array of 16 indentations with a spacing of 40 μm was performed on each sample. Each indent covers an equilateral triangle area of approximately 85 μm2, with a lateral length of about 14 μm and a depth of 2 μm.”\nPage 9: “Indentation hardness and modulus were measured in all the samples (as-cast, homogenized, and aged) to assess the hardness changes due to heat treatment. Hardness and modulus values presented are derived from the CSM data and averaged between depths of 500 and 1900 nm.”\n\nExtraction notes:\nNanoindentation hardness is retained in GPa, without conversion to HV. The modulus is retained under the authors’ reported designation, nanoindentation elastic modulus, rather than reclassified as Young’s modulus.\n0.3 is the Poisson’s ratio used in the indentation analysis, not a separately reported measurement.\nNo plastic deformation mechanism is explicitly identified for the TiVNbTa-2 test. The age-softening discussion concerns reduced interstitial solid-solution strengthening; it does not establish a plastic-strain accommodation mechanism for this condition.\nThe Orowan-looping model and associated hardening increments apply explicitly to TiVNbTa-4, not TiVNbTa-2. Introductory literature values for compression strength and tensile ductility are likewise not assigned to this aged condition."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 2,
+                "unresolved": [
+                    "../../Properties_Mechanism_Source_Text",
+                    "../../Properties_Mechanism_Source_Text"
+                ],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "TiVNbTa-3": {
+        "composition_processing": {
+            "Material": "TiVNbTa-3",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "IGF, CID, DCPES: 0.136; ICP-OES: 0.03",
+                "Ti": "IGF, CID, DCPES: 24.6; ICP-OES: 24.6",
+                "V": "IGF, CID, DCPES: 26.2; ICP-OES: 26.7",
+                "Cr": "Not Reported",
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "IGF, CID, DCPES: 0.116; ICP-OES: 0.114",
+                "Nb": "IGF, CID, DCPES: 25.6; ICP-OES: 25.9",
+                "Mo": "Not Reported",
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": "IGF, CID, DCPES: 23; ICP-OES: 22.4",
+                "W": "Not Reported",
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": {
+                        "C": "IGF, CID, DCPES: 0.181; ICP-OES: 0.098",
+                        "N": "IGF, CID, DCPES: <0.0032; ICP-OES: 0.013",
+                        "O": "IGF, CID, DCPES: 0.091; ICP-OES: 0.039",
+                        "P": "IGF, CID, DCPES: 0.015; ICP-OES: <0.015",
+                        "S": "IGF, CID, DCPES: <0.0014; ICP-OES: 0.006"
+                    },
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Vacuum induction melting",
+                    "Atmosphere": "Vacuum during melting; inert environment during post-solidification cooling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Rapid cooling after melting/solidification; numerical cooling rate Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Raw elements supplied in slug and foil form; purity >99.95%; supplier Alfa Aesar; vacuum/chamber pressure Not Reported"
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 1,
+                            "Type": "Homogenization",
+                            "Temperature_C": 1200,
+                            "Holding_Time_hr": 168,
+                            "Cooling_Method": "Rapid cooling in an inert environment",
+                            "Heating_Rate_C_per_s": "Not Reported",
+                            "Cooling_Rate_C_per_s": "Not Reported"
+                        },
+                        {
+                            "Step": 2,
+                            "Global_Step": 3,
+                            "Type": "Thermal aging",
+                            "Temperature_C": 700,
+                            "Holding_Time_hr": 120,
+                            "Cooling_Method": "Not Reported",
+                            "Heating_Rate_C_per_s": "Not Reported",
+                            "Cooling_Rate_C_per_s": "Not Reported"
+                        }
+                    ],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 2,
+                            "Method": "Sectioning",
+                            "Parameters": {
+                                "Specimen shape": "Square",
+                                "Thickness": "3–5 mm",
+                                "Side length": "approximately 5 mm",
+                                "Sectioning technique": "Not Reported",
+                                "Temperature": "Not Reported",
+                                "Time": "Not Reported",
+                                "Speed": "Not Reported"
+                            }
+                        }
+                    ]
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Composition basis: shared parent-ingot chemistry; aged-specific overall measurement Not Reported. The two bulk-composition measurements are retained separately because the paper does not designate either as preferred. No averaging or normalization has been performed. All concentrations in Table 2 are at.%. Others total is Not Reported for both measurement sets; an aggregate Others concentration is not explicitly reported, so individual values and detection limits are preserved without calculating a total. For both measurement sets, B, Al, Cr, Mn, Fe, Co, Ni, Mo, Tc, Ru, Rh, Hf, W, Re, Os, Ir, and Zr are Not Reported.\n“The chemistry of the final ingots was characterized using different techniques, inert gas fusion (IGF), combustion infrared detection (CID), and direct current plasma emission spectroscopy (DCPES) techniques as well as inductively coupled plasma optical emission spectrometry (ICP-OES). The final alloy compositions were comparable to the targeted compositions (Table 2).”\n“Table 2. Measured compositions of homogenized TiVNbTa ingots (21). Concentrations are in atomic %.”\nThe Fig. 2 EDX-map annotations and Fig. 4 precipitate/matrix analyses are not used as overall composition: bulk ingot measurements are available in Table 2, and local compositions are excluded.",
+            "Processing_Source_Text": "Table 1 identifies “TiVNbTa-3”: “Homogenized and then aged at 700°C for 5 days”. Holding times are expressed in hours by unit conversion: homogenization for 7 days = 168 hr; aging for 5 days = 120 hr. Global_Step 2 is the explicitly reported sectioning between homogenization and aging. Thermal-aging specimens were encapsulated in a quartz tube under vacuum. No hot or cold working or severe plastic deformation is listed. HIP is 0: no HIP reported.\nSynthesis, shared by all five conditions: “High-purity (>99.95%) raw elements in slug and foil form were obtained from Alfa Aesar. Ti-V-Nb-Ta RHEA samples were fabricated by vacuum induction melting and then rapidly cooled down in an inert environment to retain the high-temperature structure.”\n“After solidification, the ingots were homogenized for 7 days at 1200°C, followed by rapid cooling in an inert environment, to eliminate any microchemical segregation generated during solidification from the liquid state.”\n“The homogenized material was then sectioned into squares with a thickness of 3 to 5 mm and a side length of approximately 5 mm, which were then encapsulated in a quartz tube under vacuum for thermal aging heat treatment.”\n“To evaluate the long-term thermal stability of the equimolar Ti-V-Nb-Ta alloy, homogenized Ti-V-Nb-Ta samples were aged for 1, 5, and 40 days at 700°C…”\n“Indentation hardness and modulus were measured in all the samples (as-cast, homogenized, and aged) to assess the hardness changes due to heat treatment.”\nSurface preparation and cleaning were assigned only to selected samples for microstructural analysis, with sample IDs Not Reported, and are not assumed to apply to this material. Their complete unassigned details are retained in the Processing_Source_Text of TiVNbTa—as-cast. Microscopy-specific FIB preparation of TEM foils and APT needles is not treated as processing of the complete bulk material."
+        },
+        "processing_route": {
+            "Route": [
+                {
+                    "Global_Step": 1,
+                    "Category": "Heat_Treatment",
+                    "Category_Step": 1,
+                    "Type": "Homogenization"
+                },
+                {
+                    "Global_Step": 2,
+                    "Category": "Other_Post_Processing",
+                    "Category_Step": 1,
+                    "Type": "Sectioning"
+                },
+                {
+                    "Global_Step": 3,
+                    "Category": "Heat_Treatment",
+                    "Category_Step": 2,
+                    "Type": "Thermal aging"
+                }
+            ],
+            "Route_String": "Vacuum induction melting → Homogenization → Sectioning → Thermal aging",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "Not Reported",
+                "Matrix_1_Code": "Not Reported",
+                "Matrix_2_Name": "None",
+                "Matrix_2_Code": 0,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "None reported for this condition",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None reported for this condition",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None reported for this condition",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "Microstructure — TiVNbTa-3\n\nCondition: Homogenized at 1200°C for 7 days, then aged at 700°C for 5 days.\n\nReporting limitation: The paper identifies this condition in Table 1, but does not report five-day-specific microstructural characterization. Fig. 3 shows TiVNbTa-1, TiVNbTa-2, and TiVNbTa-4—not TiVNbTa-3. The detailed precipitate analyses concern the 40-day-aged sample and are therefore not assigned to TiVNbTa-3.\n\nMatrix: The matrix structure after five days of aging is not explicitly identified. Codes 0 denote unused additional phase slots, not evidence that the material lacks a matrix.\n\nPrecipitates: No precipitate types are explicitly characterized for the five-day-aged condition. The 0 codes denote unfilled precipitate slots; they do not establish that this condition is precipitate-free. Crystal_Structure_Name is Not Reported for the first, second, and third precipitates. Precipitate sizes are specified in nm, precipitate volume percentages in %, and precipitate chemical compositions in at%.\n\nOther quantitative microstructural features: Grain size and void size are specified in nm; grain boundary density, stacking fault density, and twin boundary density in 1/m; dislocation density in 1/m². Grain aspect ratio, texture coefficient or texture intensity, void density or porosity, void aspect ratio, point defect density, twin volume fraction, shear band volume fraction, kink band volume fraction, chemical short-range order, and lattice distortion are specified as unitless. All are Not Reported for TiVNbTa-3, the five-day-aged condition.\n\nReported Homogenized Precursor Microstructure:\nThese observations apply to the homogenized condition before aging, not to a separately characterized five-day-aged specimen.\nMatrix_1_Name: Ti-V-Nb-Ta single-phase BCC matrix.\nMatrix_1_Code: 7.\nMatrix_2_Name / Matrix_2_Code: None / 0.\nMatrix_3_Name / Matrix_3_Code: None / 0.\nElemental distribution: Fully homogeneous.\nGrain size: Greater than 150 μm.\nSecondary-phase precipitates: Reported to be absent.\nPossible pores: Black dots described as likely originating from pores rather than secondary phases; no quantitative pore measurements reported.\n\nThe paper also reports, for the aging series generally, no obvious changes in grain morphology or alloying-element distribution at the submicrometer scale, even after 40 days. It does not provide a separate quantitative grain-size measurement for TiVNbTa-3.\n\nNo figure-derived microstructural values were assigned to the five-day-aged material.\n\nTable 1, page 2 — condition identification:\nTiVNbTa-3: “Homogenized and then aged at 700°C for 5 days”.\n\nMicrostructure section, page 2 — homogenized precursor:\n“After homogenization at 1200°C for 7 days, the Ti-V-Nb-Ta sample exhibits a single-phase BCC structure with a fully homogeneous elemental distribution and a grain size greater than 150 μm, Fig. 2.”\n\nMicrostructure section, page 2 — possible pores in the homogenized sample:\n“The black dots in the scanning electron microscopy (SEM) image and the electron backscatter diffraction (EBSD) maps (Fig. 2) likely originate from the pores in the alloy rather than any secondary phases because no obvious aggregation of alloying elements can be seen from the energy-dispersive x-ray (EDX) maps.”\n\nMicrostructure section, page 2 — aging-series observation:\n“When aged at 700°C, the grain morphology and alloying elements distribution were not observed to exhibit obvious changes at the submicrometer scale even after 40 days (fig. S1).”\n\nMicrostructure section, page 2 — condition-specific precipitation observations:\n“Under the homogenized condition (TiVNbTa-1), samples were observed to be free of secondary phase precipitates. Under the 1-day aging condition (TiVNbTa-2), a few precipitates are seen to nucleate at grain boundaries (Fig. 3B). Upon further aging, in addition to grain boundary precipitates, precipitation also occurs within the grains (Fig. 3C).”\n\nFig. 3, page 4 — printed sample labels:\nPanel A: “TiVNbTa-1”; panel B: “TiVNbTa-2”; panels C and D: “TiVNbTa-4”. These panels do not identify the five-day-aged condition.\n\nFig. 4 caption, page 5 — scope of precipitate composition analysis:\n“Composition analysis of precipitates in the sample TiVNbTa-4.”\n\nFig. 5 caption, page 6 — scope of phase and orientation analysis:\n“TKD phase and orientation (IPF Y) maps show the microstructure of the sample TiVNbTa-4.”"
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Indentation — nanoindentation",
+                        "Strain_Rate_per_s": 0.05,
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "{\"Aging_Specimen_Shape\":\"Square\",\"Aging_Specimen_Thickness_mm\":\"3–5\",\"Aging_Specimen_Side_Length_mm\":\"Approximately 5\",\"Indent_Footprint_Shape\":\"Equilateral triangle\",\"Indent_Footprint_Area_um^2\":\"Approximately 85\",\"Indent_Footprint_Lateral_Length_um\":\"About 14\"}"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": 146,
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "0.3 (adopted for nanoindentation analysis; not reported as a measured property)",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Mechanical_Properties/Elasticity/Youngs_Modulus_GPa",
+                            "Figure": "Fig. 1",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Material: TiVNbTa-3\nMaterial_Condition: Homogenized at 1200°C for 7 days, then aged at 700°C for 5 days\n\nAdditional_Test_Parameters: {\"Instrument\":\"Agilent G200 nanoindenter\",\"Indenter\":\"Berkovich diamond tip\",\"Measurement_Method\":\"Continuous stiffness measurement (CSM)\",\"CSM_Frequency_Hz\":45,\"Harmonic_Amplitude_nm\":2,\"Number_of_Indentations_per_Sample\":16,\"Indentation_Spacing_um\":40,\"Indentation_Depth_um\":2,\"Property_Averaging_Depth_Range_nm\":\"500–1900\"}\n\nNanoindentation_Hardness_GPa: 4.75. This property is retained here because the schema has no nanoindentation-hardness field; Hardness_HV remains Not Reported.\nOriginal nanoindentation-hardness figure-derived entry: {\"Field\":\"Mechanical_Properties.Strength.Nanoindentation_Hardness_GPa\",\"Value\":\"4.75 GPa\",\"Figure\":\"Fig. 1\",\"Type\":\"read_from_plot\"}\nYoungs_Modulus_GPa figure-derived Value: 146 GPa; Figure: Fig. 1; Type: read_from_plot.\n\nProperty_Notes:\nThe hardness and modulus values are read from the TiVNbTa-3 bars in Fig. 1, using the left hardness axis and right modulus axis, respectively.\nThe modulus is reported by the authors as nanoindentation elastic modulus.\nNanoindentation hardness is retained in GPa. No conversion to Vickers hardness is performed.\n\nMechanism_Notes: No plastic strain-accommodation mechanism is explicitly reported or evidenced for the TiVNbTa-3 nanoindentation test. The age-softening explanation concerns changes during thermal aging, not a deformation mechanism identified during this test. The Orowan-looping analysis is explicitly for TiVNbTa-4 and is not assigned to TiVNbTa-3.\n\nSource: Table 1, page 2\nText: TiVNbTa-3: “Homogenized and then aged at 700°C for 5 days”.\n\nSource: Fig. 1, page 2\nText: Caption: “Nanoindentation hardness. Samples after different heat treatments are described in Table 1.” The plot labels the red bars “Hardness” with a GPa axis and the blue bars “Modulus” with a separate GPa axis. For TiVNbTa-3, the bar heights read 4.75 GPa hardness and 146 GPa modulus.\n\nSource: Results — Nanoindentation hardness and modulus, page 2\nText: “After homogenization, the Ti-V-Nb-Ta samples displayed a characteristic age softening behavior, with the material progressively softening over the thermal aging period (Fig. 1).”\n\nSource: Materials and Methods — Materials, page 8\nText: “The homogenized material was then sectioned into squares with a thickness of 3 to 5 mm and a side length of approximately 5 mm, which were then encapsulated in a quartz tube under vacuum for thermal aging heat treatment.”\n\nSource: Materials and Methods — Nanoindentation tests, page 9\nText: “Nanoindentation was carried out on an Agilent G200 nanoindenter with a Berkovich diamond indenter tip. Values of hardness and elastic modulus were measured using the continuous stiffness measurement (CSM) method (49), with an indentation strain rate at 0.05 s−1, a CSM frequency of 45 Hz, a harmonic amplitude of 2 nm, and the Poisson’s ratio of 0.3. An array of 16 indentations with a spacing of 40 μm was performed on each sample. Each indent covers an equilateral triangle area of approximately 85 μm2, with a lateral length of about 14 μm and a depth of 2 μm. Indentation hardness and modulus were measured in all the samples (as-cast, homogenized, and aged) to assess the hardness changes due to heat treatment. Hardness and modulus values presented are derived from the CSM data and averaged between depths of 500 and 1900 nm.”\n\nSource: Materials and Methods — Theoretical analysis of precipitation hardening effects, page 9\nText: “As shown in Fig. 3, the intragranular precipitates in the TiVNbTa-4 sample have a volume fraction of around 3% and exhibit three distinct morphologies: plate-like, rod-like, and particle-like.” “These intragranular precipitates are likely semicoherent and nonshearable, and the strengthening mechanism is thus based on Orowan looping mechanisms.” This analysis concerns TiVNbTa-4, not TiVNbTa-3.\n\nScope_Notes:\nOnly results applicable to TiVNbTa-3 are extracted. Introductory strength and ductility values cited from earlier studies are not assigned to this five-day-aged condition.\nThe 700°C temperature is the aging temperature. The nanoindentation testing temperature is not explicitly reported."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 1,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "TiVNbTa-4": {
+        "composition_processing": {
+            "Material": "TiVNbTa-4",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "IGF, CID, DCPES: 0.136; ICP-OES: 0.03",
+                "Ti": "IGF, CID, DCPES: 24.6; ICP-OES: 24.6",
+                "V": "IGF, CID, DCPES: 26.2; ICP-OES: 26.7",
+                "Cr": "Not Reported",
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "IGF, CID, DCPES: 0.116; ICP-OES: 0.114",
+                "Nb": "IGF, CID, DCPES: 25.6; ICP-OES: 25.9",
+                "Mo": "Not Reported",
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": "IGF, CID, DCPES: 23; ICP-OES: 22.4",
+                "W": "Not Reported",
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": {
+                        "C": "IGF, CID, DCPES: 0.181; ICP-OES: 0.098",
+                        "N": "IGF, CID, DCPES: <0.0032; ICP-OES: 0.013",
+                        "O": "IGF, CID, DCPES: 0.091; ICP-OES: 0.039",
+                        "P": "IGF, CID, DCPES: 0.015; ICP-OES: <0.015",
+                        "S": "IGF, CID, DCPES: <0.0014; ICP-OES: 0.006"
+                    },
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Vacuum induction melting",
+                    "Atmosphere": "Vacuum during melting; inert environment during post-solidification cooling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Rapid cooling after melting/solidification; numerical cooling rate Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Raw elements supplied in slug and foil form; purity >99.95%; supplier Alfa Aesar; vacuum/chamber pressure Not Reported"
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 1,
+                            "Type": "Homogenization",
+                            "Temperature_C": 1200,
+                            "Holding_Time_hr": 168,
+                            "Cooling_Method": "Rapid cooling in an inert environment",
+                            "Heating_Rate_C_per_s": "Not Reported",
+                            "Cooling_Rate_C_per_s": "Not Reported"
+                        },
+                        {
+                            "Step": 2,
+                            "Global_Step": 3,
+                            "Type": "Thermal aging",
+                            "Temperature_C": 700,
+                            "Holding_Time_hr": 960,
+                            "Cooling_Method": "Not Reported",
+                            "Heating_Rate_C_per_s": "Not Reported",
+                            "Cooling_Rate_C_per_s": "Not Reported"
+                        }
+                    ],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 2,
+                            "Method": "Sectioning",
+                            "Parameters": {
+                                "Specimen shape": "Square",
+                                "Thickness": "3–5 mm",
+                                "Side length": "approximately 5 mm",
+                                "Sectioning technique": "Not Reported",
+                                "Temperature": "Not Reported",
+                                "Time": "Not Reported",
+                                "Speed": "Not Reported"
+                            }
+                        }
+                    ]
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Composition basis: shared parent-ingot chemistry; aged-specific overall measurement Not Reported. The two bulk-composition measurements are retained separately because the paper does not designate either as preferred. No averaging or normalization has been performed. All concentrations in Table 2 are at.%. Others total is Not Reported for both measurement sets; an aggregate Others concentration is not explicitly reported, so individual values and detection limits are preserved without calculating a total. For both measurement sets, B, Al, Cr, Mn, Fe, Co, Ni, Mo, Tc, Ru, Rh, Hf, W, Re, Os, Ir, and Zr are Not Reported.\n“The chemistry of the final ingots was characterized using different techniques, inert gas fusion (IGF), combustion infrared detection (CID), and direct current plasma emission spectroscopy (DCPES) techniques as well as inductively coupled plasma optical emission spectrometry (ICP-OES). The final alloy compositions were comparable to the targeted compositions (Table 2).”\n“Table 2. Measured compositions of homogenized TiVNbTa ingots (21). Concentrations are in atomic %.”\nThe Fig. 2 EDX-map annotations and Fig. 4 precipitate/matrix analyses are not used as overall composition: bulk ingot measurements are available in Table 2, and local compositions are excluded.",
+            "Processing_Source_Text": "Table 1 identifies “TiVNbTa-4”: “Homogenized and then aged at 700°C for 40 days”. Holding times are expressed in hours by unit conversion: homogenization for 7 days = 168 hr; aging for 40 days = 960 hr. Global_Step 2 is the explicitly reported sectioning between homogenization and aging. Thermal-aging specimens were encapsulated in a quartz tube under vacuum. No hot or cold working or severe plastic deformation is listed. HIP is 0: no HIP reported.\nSynthesis, shared by all five conditions: “High-purity (>99.95%) raw elements in slug and foil form were obtained from Alfa Aesar. Ti-V-Nb-Ta RHEA samples were fabricated by vacuum induction melting and then rapidly cooled down in an inert environment to retain the high-temperature structure.”\n“After solidification, the ingots were homogenized for 7 days at 1200°C, followed by rapid cooling in an inert environment, to eliminate any microchemical segregation generated during solidification from the liquid state.”\n“The homogenized material was then sectioned into squares with a thickness of 3 to 5 mm and a side length of approximately 5 mm, which were then encapsulated in a quartz tube under vacuum for thermal aging heat treatment.”\n“To evaluate the long-term thermal stability of the equimolar Ti-V-Nb-Ta alloy, homogenized Ti-V-Nb-Ta samples were aged for 1, 5, and 40 days at 700°C…”\n“Indentation hardness and modulus were measured in all the samples (as-cast, homogenized, and aged) to assess the hardness changes due to heat treatment.”\nSurface preparation and cleaning were assigned only to selected samples for microstructural analysis, with sample IDs Not Reported, and are not assumed to apply to this material. Their complete unassigned details are retained in the Processing_Source_Text of TiVNbTa—as-cast. Microscopy-specific FIB preparation of TEM foils and APT needles is not treated as processing of the complete bulk material."
+        },
+        "processing_route": {
+            "Route": [
+                {
+                    "Global_Step": 1,
+                    "Category": "Heat_Treatment",
+                    "Category_Step": 1,
+                    "Type": "Homogenization"
+                },
+                {
+                    "Global_Step": 2,
+                    "Category": "Other_Post_Processing",
+                    "Category_Step": 1,
+                    "Type": "Sectioning"
+                },
+                {
+                    "Global_Step": 3,
+                    "Category": "Heat_Treatment",
+                    "Category_Step": 2,
+                    "Type": "Thermal aging"
+                }
+            ],
+            "Route_String": "Vacuum induction melting → Homogenization → Sectioning → Thermal aging",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "Ti-V-Nb-Ta matrix",
+                "Matrix_1_Code": 7,
+                "Matrix_2_Name": "None",
+                "Matrix_2_Code": 0,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "Grain-boundary α-Ti containing solid-solution oxygen and nitrogen",
+                "Classification_Code": 10,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Ti_{>90}",
+                "Morphology": "Coarse particles at grain boundaries"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "Plate-like intragranular α-Ti containing solid-solution oxygen and nitrogen",
+                "Classification_Code": 10,
+                "Precipitate_Size_nm": "Diameter: 1000 nm; Thickness: 50 nm. Dimensions stated in the precipitation-hardening model; diameter originally reported as 1 μm. Measured average size is Not Reported.",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Plate-like"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "Rod-like intragranular α-Ti containing solid-solution oxygen and nitrogen",
+                "Classification_Code": 10,
+                "Precipitate_Size_nm": "Diameter: 20 nm; Length: 500 nm. Dimensions stated in the precipitation-hardening model. Measured average size is Not Reported.",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Rod-like"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [
+                {
+                    "Field": "Microstructure_Source_Text",
+                    "Figure": "Fig. 4C",
+                    "Type": "annotated"
+                },
+                {
+                    "Field": "Microstructure_Source_Text",
+                    "Figure": "Fig. 4C",
+                    "Type": "annotated"
+                },
+                {
+                    "Field": "Microstructure_Source_Text",
+                    "Figure": "Fig. 4C",
+                    "Type": "annotated"
+                },
+                {
+                    "Field": "Microstructure_Source_Text",
+                    "Figure": "Fig. 4C",
+                    "Type": "annotated"
+                }
+            ],
+            "Microstructure_Source_Text": "{\"Material\":\"TiVNbTa-4\",\"Microstructure\":{\"Processing_Conditions\":[{\"Condition\":\"Homogenized precursor: 1200°C for 7 days\",\"Condition_Note\":\"The paper identifies this precursor condition as TiVNbTa-1. Its measurements are not assigned to the final aged condition unless explicitly reported.\",\"Matrix\":{\"Matrix_1_Name\":\"Ti-V-Nb-Ta solid-solution matrix\",\"Matrix_1_Structure_Name\":\"BCC\",\"Matrix_1_Code\":7,\"Matrix_2_Name\":\"None\",\"Matrix_2_Code\":0,\"Matrix_3_Name\":\"None\",\"Matrix_3_Code\":0,\"Microstructural_Description\":\"Single-phase BCC structure with a fully homogeneous elemental distribution; free of secondary-phase precipitates.\"},\"First_Precipitate\":{\"Precipitate_Name\":\"None\",\"Classification_Code\":0,\"Precipitate_Size (nm)\":\"Not Reported\",\"Precipitate_Volume_Percentage (%)\":\"Not Reported\",\"Precipitate_Chemical_Composition (at%)\":\"Not Reported\",\"Morphology\":\"Not Reported\"},\"Second_Precipitate\":{\"Precipitate_Name\":\"None\",\"Classification_Code\":0,\"Precipitate_Size (nm)\":\"Not Reported\",\"Precipitate_Volume_Percentage (%)\":\"Not Reported\",\"Precipitate_Chemical_Composition (at%)\":\"Not Reported\",\"Morphology\":\"Not Reported\"},\"Third_Precipitate\":{\"Precipitate_Name\":\"None\",\"Classification_Code\":0,\"Precipitate_Size (nm)\":\"Not Reported\",\"Precipitate_Volume_Percentage (%)\":\"Not Reported\",\"Precipitate_Chemical_Composition (at%)\":\"Not Reported\",\"Morphology\":\"Not Reported\"},\"Other_Quantitative_Microstructural_Features\":{\"Grain_Size\":\">150 μm\",\"Grain_Size_Unit_Note\":\"Original reported unit retained.\",\"Grain_Aspect_Ratio (unitless)\":\"Not Reported\",\"Grain_Boundary_Density (1/m)\":\"Not Reported\",\"Texture_Coefficient_or_Intensity (unitless)\":\"Not Reported\",\"Void_Size (nm)\":\"Not Reported\",\"Void_Density_or_Porosity (unitless)\":\"Not Reported\",\"Void_Aspect_Ratio (unitless)\":\"Not Reported\",\"Point_Defect_Density (unitless)\":\"Not Reported\",\"Dislocation_Density (1/m²)\":\"Not Reported\",\"Stacking_Fault_Density (1/m)\":\"Not Reported\",\"Twin_Boundary_Density (1/m)\":\"Not Reported\",\"Twin_Volume_Fraction (unitless)\":\"Not Reported\",\"Shear_Band_Volume_Fraction (unitless)\":\"Not Reported\",\"Kink_Band_Volume_Fraction (unitless)\":\"Not Reported\",\"Chemical_Short_Range_Order (unitless)\":\"Not Reported\",\"Lattice_Distortion (unitless)\":\"Not Reported\"},\"Other_Microstructural_Features\":{\"Possible_Pores\":\"The authors state that black dots in the SEM image and EBSD maps likely originate from pores rather than secondary phases. This identification is tentative.\"}},{\"Condition\":\"Homogenized at 1200°C for 7 days, then aged at 700°C for 40 days\",\"Sample_ID\":\"TiVNbTa-4\",\"Matrix\":{\"Matrix_1_Name\":\"Ti-V-Nb-Ta matrix\",\"Matrix_1_Structure_Name\":\"BCC\",\"Matrix_1_Code\":7,\"Matrix_2_Name\":\"None\",\"Matrix_2_Code\":0,\"Matrix_3_Name\":\"None\",\"Matrix_3_Code\":0,\"Microstructural_Description\":\"BCC matrix containing grain-boundary and intragranular α-Ti precipitates. Grain morphology and alloying-element distribution showed no obvious changes at the submicrometer scale after aging for 40 days.\",\"Total_Matrix_C_N_O_Content\":\"0.56–0.64 at%\"},\"Precipitate_Ordering_Note\":\"Four populations are explicitly distinguished: grain-boundary precipitates and three intragranular morphologies. Population-specific measured volume fractions and average sizes are not reported. The authors' presentation order is retained: grain-boundary, plate-like, rod-like, then particle-like. The fourth population is recorded separately. Dimensions reported in the precipitation-hardening analysis are identified as model inputs, not measured average sizes.\",\"First_Precipitate\":{\"Precipitate_Name\":\"Grain-boundary α-Ti containing solid-solution oxygen and nitrogen\",\"Crystal_Structure_Name\":\"HCP\",\"Classification_Code\":10,\"Precipitate_Size (nm)\":\"Not Reported\",\"Precipitate_Volume_Percentage (%)\":\"Not Reported\",\"Precipitate_Chemical_Composition (at%)\":\"Ti_{>90}\",\"Composition_Note\":\"EDX lower bound; quantification included only Ti, V, Nb and Ta. A complete composition specifically assigned to grain-boundary precipitates is Not Reported.\",\"Morphology\":\"Coarse particles at grain boundaries\",\"Orientation_Features\":\"Boundary precipitates mainly exhibit two orientations. Precipitates growing from the same parent BCC grain exhibit the same orientation; one of the 12 Burgers orientation relationship variants dominates their growth.\"},\"Second_Precipitate\":{\"Precipitate_Name\":\"Plate-like intragranular α-Ti containing solid-solution oxygen and nitrogen\",\"Crystal_Structure_Name\":\"HCP\",\"Classification_Code\":10,\"Precipitate_Size (nm)\":{\"Diameter\":1000,\"Thickness\":50,\"Basis\":\"Dimensions stated in the precipitation-hardening model; diameter originally reported as 1 μm. Measured average size is Not Reported.\"},\"Precipitate_Volume_Percentage (%)\":\"Not Reported\",\"Precipitate_Chemical_Composition (at%)\":\"Not Reported\",\"Composition_Note\":\"No composition is explicitly assigned to the plate-like population separately.\",\"Morphology\":\"Plate-like\",\"Reported_Image_Contrast\":\"Lighter contrast than the particle-like and rod-like intragranular precipitates.\"},\"Third_Precipitate\":{\"Precipitate_Name\":\"Rod-like intragranular α-Ti containing solid-solution oxygen and nitrogen\",\"Crystal_Structure_Name\":\"HCP\",\"Classification_Code\":10,\"Precipitate_Size (nm)\":{\"Diameter\":20,\"Length\":500,\"Basis\":\"Dimensions stated in the precipitation-hardening model. Measured average size is Not Reported.\"},\"Precipitate_Volume_Percentage (%)\":\"Not Reported\",\"Precipitate_Chemical_Composition (at%)\":\"Not Reported\",\"Composition_Note\":\"No composition is explicitly assigned to the rod-like population separately.\",\"Morphology\":\"Rod-like\",\"Reported_Image_Contrast\":\"Dark contrast.\"},\"Additional_Precipitate\":{\"Precipitate_Name\":\"Particle-like intragranular α-Ti containing solid-solution oxygen and nitrogen\",\"Crystal_Structure_Name\":\"HCP\",\"Classification_Code\":10,\"Precipitate_Size (nm)\":{\"Diameter\":60,\"Basis\":\"Dimension stated in the precipitation-hardening model. Measured average size is Not Reported.\"},\"Precipitate_Volume_Percentage (%)\":\"Not Reported\",\"Precipitate_Chemical_Composition (at%)\":\"Not Reported\",\"Composition_Note\":\"No composition is explicitly assigned to the particle-like population separately.\",\"Morphology\":\"Particle-like\",\"Reported_Image_Contrast\":\"Dark contrast.\"},\"Shared_Precipitate_Characteristics\":{\"Combined_Intragranular_Precipitate_Volume_Percentage\":\"Approximately 3%\",\"Volume_Fraction_Note\":\"This value describes the intragranular precipitates collectively; it is not reported separately for each morphology or for the grain-boundary population.\",\"EDX_Composition_of_Intergranular_and_Intragranular_Precipitates\":\"Ti_{>90}\",\"EDX_Composition_Basis\":\"at%; only Ti, V, Nb and Ta included in quantification.\",\"APT_Precipitate_Chemical_Composition (at%)\":\"Ti₇₃.₇V₀.₅₉Nb₀.₃₃Ta₀.₃₁O₁₈.₃C₀.₇₉N₅.₈₈\",\"APT_Composition_Assignment_Note\":\"The APT analysis sampled part of a precipitate and its surrounding matrix. The paper does not explicitly assign this complete composition to a particular precipitate morphology or location; it is therefore retained as a shared precipitate analysis rather than copied into individual population fields.\",\"Chemical_Nature\":\"Metallic α-Ti with oxygen and nitrogen in solid solution, rather than oxide or nitride compounds.\",\"Intragranular_Alignment\":\"Aligned along specific directions within each grain.\",\"Intragranular_Structure\":\"Finely interleaved lamellae.\",\"Precipitate_Matrix_Orientation_Relationship\":\"(0002)HCP ∥ {110}BCC and [11̅20]HCP ∥ ⟨111⟩BCC; Burgers orientation relationship.\",\"Intragranular_Orientation_Features\":\"Six different (0002)HCP orientations and 11 Burgers orientation relationship variants were identified in the mapped grain. Six variants were identified with a 10 nm TKD pixel size, whereas 11 were identified with a 5 nm pixel size.\",\"Model_Assumptions_Not_Used_as_Measured_Volume_Fractions\":\"The precipitation-hardening analysis assumes equal volume fractions of 1% for each of the plate-like, rod-like and particle-like intragranular populations.\",\"Interface_Description\":\"The authors describe the intragranular precipitates as likely semicoherent and nonshearable; this is a qualified statement used in the hardening analysis.\"},\"Other_Quantitative_Microstructural_Features\":{\"Grain_Size (nm)\":\"Not Reported\",\"Grain_Aspect_Ratio (unitless)\":\"Not Reported\",\"Grain_Boundary_Density (1/m)\":\"Not Reported\",\"Texture_Coefficient_or_Intensity (unitless)\":\"Not Reported\",\"Void_Size (nm)\":\"Not Reported\",\"Void_Density_or_Porosity (unitless)\":\"Not Reported\",\"Void_Aspect_Ratio (unitless)\":\"Not Reported\",\"Point_Defect_Density (unitless)\":\"Not Reported\",\"Dislocation_Density (1/m²)\":\"Not Reported\",\"Stacking_Fault_Density (1/m)\":\"Not Reported\",\"Twin_Boundary_Density (1/m)\":\"Not Reported\",\"Twin_Volume_Fraction (unitless)\":\"Not Reported\",\"Shear_Band_Volume_Fraction (unitless)\":\"Not Reported\",\"Kink_Band_Volume_Fraction (unitless)\":\"Not Reported\",\"Chemical_Short_Range_Order (unitless)\":\"Not Reported\",\"Lattice_Distortion (unitless)\":\"Not Reported\"},\"Other_Microstructural_Features\":{\"Precipitate_Free_Zones\":\"Denuded or precipitate-free zones extend around 3 μm adjacent to grain boundaries.\",\"PFZ_Chemistry\":\"The discussion describes these zones as oxygen/nitrogen depleted.\",\"Grain_Size_Note\":\"The >150 μm grain size is explicitly reported for the homogenized precursor. No separate numerical grain size is reported for TiVNbTa-4.\",\"Lattice_Distortion_Note\":\"The paper reports an approximately 17.6% decrease in a calculated atomic-size-difference parameter when modeled oxygen content changes from 1.2 to 0.6 at%. These compositions are proxies for the interstitial contents of the 1-day and 40-day conditions, not a directly reported absolute lattice-distortion value for TiVNbTa-4.\"}}]},\"Figure_Derived_Fields\":[{\"Field\":\"Microstructure.Shared_Precipitate_Characteristics.APT_Precipitate_Chemical_Composition.V\",\"Value\":\"0.59 at%\",\"Figure\":\"Fig. 4C\",\"Type\":\"annotated\"},{\"Field\":\"Microstructure.Shared_Precipitate_Characteristics.APT_Precipitate_Chemical_Composition.Nb\",\"Value\":\"0.33 at%\",\"Figure\":\"Fig. 4C\",\"Type\":\"annotated\"},{\"Field\":\"Microstructure.Shared_Precipitate_Characteristics.APT_Precipitate_Chemical_Composition.Ta\",\"Value\":\"0.31 at%\",\"Figure\":\"Fig. 4C\",\"Type\":\"annotated\"},{\"Field\":\"Microstructure.Shared_Precipitate_Characteristics.APT_Precipitate_Chemical_Composition.C\",\"Value\":\"0.79 at%\",\"Figure\":\"Fig. 4C\",\"Type\":\"annotated\"}],\"Microstructure_Source_Text\":[{\"Source\":\"Page 2, Microstructure\",\"Text\":\"After homogenization at 1200°C for 7 days, the Ti-V-Nb-Ta sample exhibits a single-phase BCC structure with a fully homogeneous elemental distribution and a grain size greater than 150 μm, Fig. 2.\"},{\"Source\":\"Page 2, Microstructure\",\"Text\":\"The black dots in the scanning electron microscopy (SEM) image and the electron backscatter diffraction (EBSD) maps (Fig. 2) likely originate from the pores in the alloy rather than any secondary phases because no obvious aggregation of alloying elements can be seen from the energy-dispersive x-ray (EDX) maps.\"},{\"Source\":\"Page 2, Microstructure\",\"Text\":\"When aged at 700°C, the grain morphology and alloying elements distribution were not observed to exhibit obvious changes at the submicrometer scale even after 40 days (fig. S1).\"},{\"Source\":\"Page 2, Microstructure\",\"Text\":\"Under the homogenized condition (TiVNbTa-1), samples were observed to be free of secondary phase precipitates.\"},{\"Source\":\"Page 2, Microstructure\",\"Text\":\"Upon further aging, in addition to grain boundary precipitates, precipitation also occurs within the grains (Fig. 3C). Another noticeable feature of the 40-day aging sample is the “denuded zones” or “precipitate-free zones (PFZs)” present around 3 μm adjacent to the grain boundary (Fig. 3C).\"},{\"Source\":\"Page 2, Microstructure\",\"Text\":\"It is seen that these intragranular precipitates were formed with a volume fraction of approximately 3%. By looking at the 3D image, three distinct morphologies of precipitates are observed in the 40-day aging sample, as shown in Fig. 3D: plate-like, rod-like, and particle-like. The particle- and rod-like precipitates show dark contrast, while the plate-like precipitates show lighter contrast. These intragranular precipitates are clearly aligned to specific directions within each grain that becomes more obvious during the thermal aging.\"},{\"Source\":\"Page 2, Microstructure\",\"Text\":\"The EDX line scans from the 40-day aged sample indicate the intergranular and intragranular precipitates are both Ti-enriched, with >90 at % Ti, although their morphology and size are obviously different.\"},{\"Source\":\"Page 2, Microstructure\",\"Text\":\"Only heavy elements (Ti, V, Nb, and Ta) were included in the EDX quantification analysis.\"},{\"Source\":\"Page 3, Microstructure\",\"Text\":\"Figure 4C shows an example of an APT tip lifted from the 40-day aged sample (TiVNbTa-4) covering part of a precipitate and the surrounding matrix. The APT results indicate that the precipitates are enriched with titanium, oxygen, and nitrogen, which accounts for 73.7, 18.3, and 5.88 at %, respectively, of the precipitate composition.\"},{\"Source\":\"Page 3, Microstructure\",\"Text\":\"APT was also used to analyze the content of major interstitials in the matrix, e.g., 1.12 to 1.3 at % (C, N, and O) in the 1-day aged sample (TiVNbTa-2) decreases to 0.56 to 0.64 at % in the 40-day aged sample (TiVNbTa-4) (table S1).\"},{\"Source\":\"Fig. 4C, printed bar annotations\",\"Text\":\"Ti: 73.70; V: 0.59; Nb: 0.33; Ta: 0.31; O: 18.30; C: 0.79; N: 5.88. The vertical axis is Content (at %). Ti, O and N values are also stated in the text; only V, Nb, Ta and C are recorded as figure-derived fields.\"},{\"Source\":\"Page 3, Microstructure\",\"Text\":\"The precipitates formed in the 40-day aged sample are metallic in nature rather than compounds.\"},{\"Source\":\"Page 3, Microstructure\",\"Text\":\"The matrix was indexed as a BCC structure, and the precipitates were indexed as a hexagonal close-packed (HCP) structure. Considering the previous APT and EELS chemical analysis, these precipitates are determined to be α-Ti phase with solid solution oxygen and nitrogen.\"},{\"Source\":\"Page 3, Microstructure\",\"Text\":\"The boundary precipitates mainly exhibit two orientations, while the intragranular precipitates exhibit six different orientations.\"},{\"Source\":\"Page 4, Microstructure\",\"Text\":\"The boundary precipitates that grew out of the same parent BCC grain exhibit the same orientation, indicating that 1 of the 12 orientation variants was dominating in the growth of boundary precipitates.\"},{\"Source\":\"Pages 4–5, Microstructure\",\"Text\":\"The six {110}BCC planes give rise to precipitates of six (0002)HCP orientations, and 11 BOR variants were identified from the grain-by-grain stereographic analysis (Fig. 6, B to G). Only six BOR variants can be identified in maps in which a 10-nm TKD pixel size was used, while 11 variants can be seen when the pixel size was 5 nm.\"},{\"Source\":\"Page 5, Discussion\",\"Text\":\"These boundary precipitates drain the adjacent matrix from solute oxygen and nitrogen, and, hence, an oxygen/nitrogen-depleted PFZ arises, with coarse particles at the boundaries. The precipitation, at the boundaries or intragranular, all undergoes the Burgers relationship with (0002)HCP ǁ {110}BCC and [11̅20]HCP ǁ <111>BCC.\"},{\"Source\":\"Page 5, Discussion\",\"Text\":\"The intragranular precipitates exhibit a finely interleaved lamellae structure that is due to the occurrence of 12 possible crystallographic variants of α-Ti in a single-parent grain.\"},{\"Source\":\"Page 9, Theoretical analysis of precipitation hardening effects\",\"Text\":\"These intragranular precipitates are likely semicoherent and nonshearable, and the strengthening mechanism is thus based on Orowan looping mechanisms.\"},{\"Source\":\"Page 9, Theoretical analysis of precipitation hardening effects\",\"Text\":\"As a first approximation, we assume an equal volume fraction for these three types precipitates. The plate-like precipitate, measuring 1 μm in diameter and 50 nm in thickness, occupies 1% of the total volume fraction. The rod-like precipitate, with dimensions of 20 nm in diameter and 500 nm in length, also contributes 1% to the total volume fraction. Similarly, the particle-like precipitate, with a diameter of 60 nm, accounts for a volume fraction of 1%.\"}]}"
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Indentation — nanoindentation",
+                        "Strain_Rate_per_s": 0.05,
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Specimen_Shape: Square; Side_Length: Approximately 5 mm; Thickness: 3–5 mm"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": 139,
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Orowan looping mechanisms",
+                        "Primary_Mechanism_Code": 8,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Theoretical precipitation-hardening analysis using Orowan-based models, supported by HAADF-STEM and 3D FIB/SEM characterization of the aged precipitate microstructure. No deformation-specific observation of dislocation loops is reported.",
+                        "In_Situ_Characterization": 0
+                    },
+                    "Figure_Derived_Fields": [
+                        {
+                            "Field": "Mechanical_Properties/Elasticity/Youngs_Modulus_GPa",
+                            "Figure": "Fig. 1",
+                            "Type": "read_from_plot"
+                        }
+                    ]
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "Material: TiVNbTa-4\nMaterial_Condition: Homogenized at 1200°C for 7 days, then aged at 700°C for 40 days\n\nAdditional_Test_Parameters:\nInstrument: Agilent G200 nanoindenter\nIndenter: Berkovich diamond tip\nMeasurement_Method: Continuous stiffness measurement (CSM)\nCSM_Frequency: 45 Hz\nHarmonic_Amplitude: 2 nm\nNumber_of_Indentations: 16\nIndentation_Spacing: 40 μm\nHardness_and_Modulus_Averaging_Depths: 500–1900 nm\nPoissons_Ratio_Used_in_Analysis: 0.3\nTemperature_Note: 700°C is the aging temperature, not an explicitly reported indentation testing temperature.\n\nReported_Indent_Dimensions:\nFootprint_Shape: Equilateral triangle\nFootprint_Area: Approximately 85 μm²\nLateral_Length: About 14 μm\nDepth: 2 μm\nGeometry_Note: The square dimensions describe the specimens sectioned before thermal aging. Indent dimensions are reported separately and are not bulk specimen dimensions.\n\nAdditional_Reported_Hardness:\nNanoindentation_Hardness_GPa: 4.22\nDecrease_Relative_to_As_Homogenized_State: Approximately 16%\nNote: Nanoindentation hardness is retained in GPa; no conversion to Vickers hardness was performed.\n\nModulus_Note: 139 GPa is read from the TiVNbTa-4 modulus bar in Fig. 1. It is the elastic modulus obtained by CSM nanoindentation, not a separately measured tensile modulus.\nPoissons_Ratio_Note: 0.3 is specified as an input to the indentation analysis; a measured Poisson's ratio is not reported.\n\nAdditional_Author_Reported_Theoretical_Results:\nStatus: Calculated precipitation-hardening contributions, not measured strengths or additional testing conditions\nCombined_CRSS_Increment_MPa: 19.25\nRod_Like_Precipitate_CRSS_Contribution_MPa: 17.42\nPlate_Like_Precipitate_CRSS_Contribution_MPa: 9.05\nParticle_Like_Precipitate_CRSS_Contribution_MPa: 11.4\nNanoindentation_Hardness_Increment_MPa: 217.48\nCalculated_Hardness_Increment_as_Percentage_of_Overall_Hardness: 5.15%\nModel_Basis: Approximately 3% intragranular precipitates; the model assumes equal volume fractions of 1% for plate-like, rod-like and particle-like populations. Grain-boundary precipitates are excluded.\nReported_Contribution_Ranking: Rod-like precipitates contribute most strongly to precipitation hardening.\n\nEvidence_and_Ranking_Note: Orowan looping is explicitly adopted by the authors for the theoretical hardening analysis of TiVNbTa-4 because the intragranular precipitates are described as likely semicoherent and nonshearable. It is not directly observed during indentation and is not established as the dominant mechanism of overall indentation plasticity. The Primary field holds the only explicitly named strain-accommodation mechanism in this analysis.\nRelated_Strengthening_and_Softening_Explanation: The authors attribute age softening to partitioning of interstitial impurities into precipitates, reducing interstitial solid-solution strengthening in the matrix. This aging explanation is not classified as an additional plastic deformation mechanism or as deformation-induced phase transformation.\nOriginal Secondary_Mechanism_Code: \"\"\nOriginal Tertiary_Mechanism_Code: \"\"\n\nFigure-derived value: Mechanical_Properties/Elasticity/Youngs_Modulus_GPa; Value: 139 GPa; Figure: Fig. 1; Type: read_from_plot.\n\nSource: Page 2, Table 1\nText: TiVNbTa-4: Homogenized and then aged at 700°C for 40 days.\n\nSource: Page 2, Nanoindentation hardness and modulus\nText: The hardness of the 40-day aged sample, TiVNbTa-4, decreased by approximately 16% relative to the as-homogenized state, dropping to 4.22 GPa, as shown in Fig. 1.\n\nSource: Fig. 1, page 2\nText: The blue Modulus bar for TiVNbTa-4 reads 139 GPa against the right-hand Modulus (GPa) axis.\n\nSource: Page 8, Materials\nText: The homogenized material was then sectioned into squares with a thickness of 3 to 5 mm and a side length of approximately 5 mm, which were then encapsulated in a quartz tube under vacuum for thermal aging heat treatment.\n\nSource: Page 9, Nanoindentation tests\nText: Nanoindentation was carried out on an Agilent G200 nanoindenter with a Berkovich diamond indenter tip. Values of hardness and elastic modulus were measured using the continuous stiffness measurement (CSM) method (49), with an indentation strain rate at 0.05 s−1, a CSM frequency of 45 Hz, a harmonic amplitude of 2 nm, and the Poisson’s ratio of 0.3.\n\nSource: Page 9, Nanoindentation tests\nText: An array of 16 indentations with a spacing of 40 μm was performed on each sample. Each indent covers an equilateral triangle area of approximately 85 μm2, with a lateral length of about 14 μm and a depth of 2 μm.\n\nSource: Page 9, Nanoindentation tests\nText: Hardness and modulus values presented are derived from the CSM data and averaged between depths of 500 and 1900 nm.\n\nSource: Page 9, Theoretical analysis of precipitation hardening effects\nText: Given the substantial difference between grain size and nanoindentation size, the hardening effect is calculated only from intragranular precipitates, excluding boundary precipitates. These intragranular precipitates are likely semicoherent and nonshearable, and the strengthening mechanism is thus based on Orowan looping mechanisms.\n\nSource: Page 10, Theoretical analysis of precipitation hardening effects\nText: Using this equation, the increase in CRSS can be derived as 19.25 MPa.\n\nSource: Page 10, Theoretical analysis of precipitation hardening effects\nText: With this equation, the increase in nanoindentation hardness caused by the precipitates with a volume fraction of 3% is calculated as ∆HIT = 217.48 MPa, representing 5.15% of the overall hardness of the TiVNbTa-4 sample. The calculations indicate that the rod-like precipitates contribute 17.42 MPa to the CRSS, while the plate-like and particle-like precipitates contribute 9.05 and 11.40 MPa, respectively.\n\nSource: Page 8, Mechanisms underpinning age softening in RHEAs\nText: Upon aging the alloys at temperatures at which the atoms of the precipitate-forming species are sufficiently mobile, the interstitials will partition to the precipitates, leaving the matrix with reduced content of interstitials impurities. Therefore, the strengthening effect from the interstitials decreases with increasing aging time, until the matrix is relatively free of interstitials.\n\nScope_Note: Only results applicable to TiVNbTa-4 are assigned to this record. Mechanical properties cited from previous studies or measured for other heat-treatment conditions are excluded."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 4,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 1,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    }
+}

@@ -1,0 +1,2564 @@
+{
+    "P15min — Powder mechanically alloyed for 15 min": {
+        "composition_processing": {
+            "Material": "P15min — Powder mechanically alloyed for 15 min",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "V": 20,
+                "Cr": 20,
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "Not Reported",
+                "Nb": "Not Reported",
+                "Mo": 20,
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": 20,
+                "W": 20,
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": null,
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Mechanical alloying using a high-energy mono ball mill",
+                    "Atmosphere": "Ar atmosphere during milling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Sample removed after 15 min from the reported mechanical-alloying program. Equipment: PULVERISETTE 6, FRITSCH, Germany. Milling speed: 250 RPM. Ceramic vial; zirconia balls of 10 mm diameter and 4 g each. Initial powder mixture: 30 g. Ball-to-powder weight ratio: 10:1. Dry milling without a process control agent. Relaxation time: 20 min after each hour of milling. The program continued for 64 h, with sampling after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h. Approximately 2 g was removed at each sampling interval, and milling balls were removed to approximately maintain the 10:1 ratio. Table 2 starting powders: W, 325 mesh, 99.0%; Mo, 150 mm, 99.9%; V, 325 mesh, 99.5%; Cr, 60–100 mesh, 99.0%; Ta, 60–100 mesh, 99.9%. The extracted Mo size unit is retained as mm; mesh sizes are not converted to μm. Milling chamber pressure is Not Reported."
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": []
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Section 2.1, page 2: “These elements were selected in equiatomic proportion as W20Mo20V20Cr20Ta20 which can also be denoted as WMoVCrTa.” The values are the explicitly reported nominal overall composition in at.%, not a measured P15min composition. No overall EDS composition is reported for this milling duration. Regional and phase compositions are not used.",
+            "Processing_Source_Text": "Section 3, page 3 reports equiatomic elemental powders, a PULVERISETTE 6 high-energy mono ball mill, a ceramic vial, 10 mm zirconia balls weighing 4 g each, dry milling without a process control agent under Ar, a 30 g initial powder mixture, a 10:1 ball-to-powder ratio, 250 RPM, and 20 min relaxation after each milling hour. Sampling was performed after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h during a 64 h program. Approximately 2 g was removed at each interval, with balls removed to approximately preserve the ratio. P15min is the sample collected after 15 min, not a powder subsequently milled for 64 h. Starting powder specifications are from Table 2, page 4. No subsequent processing is reported for P15min. No values are extracted from figures."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "Mechanical alloying using a high-energy mono ball mill",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "None",
+                "Matrix_1_Code": 0,
+                "Matrix_2_Name": "None",
+                "Matrix_2_Code": 0,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "P15min is the as-milled powder collected after 15 min. Section 4.1.2, page 3: “The features of the powder mixture milled after 15 min show irregular morphology.” Section 4.1.3, page 7 reports sharp, high-intensity elemental reflections from W, Mo, Cr and Ta, with very weak initial V reflections. No alloy matrix or precipitate is identified for P15min. None/code 0 denotes an unused matrix or precipitate slot, not absence of the reported elemental crystalline constituents. Fig. 2(a) corresponds to this condition, but no dimensions or additional features are measured from it. The phases and crystallite sizes reported at later milling durations are not transferred to P15min."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Not Reported",
+                        "Strain_Rate_per_s": "Not Reported",
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "No mechanical test or test-specific plastic deformation mechanism is reported for P15min. This is a missing-data placeholder, not an identified testing condition. Section 3, page 3 assigns cylindrical compression specimens and hardness measurements to alloy ingots. Section 4.2.3 reports ingot compression and indentation results; these are excluded from P15min. The general milling discussion in Section 4.1.2 describes plastic deformation, work hardening and fracture, but does not establish a mechanical-test property or a classified plastic deformation mechanism for P15min."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "P4h — Powder mechanically alloyed for 4 h": {
+        "composition_processing": {
+            "Material": "P4h — Powder mechanically alloyed for 4 h",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "V": 20,
+                "Cr": 20,
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "Not Reported",
+                "Nb": "Not Reported",
+                "Mo": 20,
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": 20,
+                "W": 20,
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": null,
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Mechanical alloying using a high-energy mono ball mill",
+                    "Atmosphere": "Ar atmosphere during milling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Sample removed after 4 h from the reported mechanical-alloying program. Equipment: PULVERISETTE 6, FRITSCH, Germany. Milling speed: 250 RPM. Ceramic vial; zirconia balls of 10 mm diameter and 4 g each. Initial powder mixture: 30 g. Ball-to-powder weight ratio: 10:1. Dry milling without a process control agent. Relaxation time: 20 min after each hour of milling. The program continued for 64 h, with sampling after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h. Approximately 2 g was removed at each sampling interval, and milling balls were removed to approximately maintain the 10:1 ratio. Table 2 starting powders: W, 325 mesh, 99.0%; Mo, 150 mm, 99.9%; V, 325 mesh, 99.5%; Cr, 60–100 mesh, 99.0%; Ta, 60–100 mesh, 99.9%. The extracted Mo size unit is retained as mm; mesh sizes are not converted to μm. Milling chamber pressure is Not Reported."
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": []
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Section 2.1, page 2: “These elements were selected in equiatomic proportion as W20Mo20V20Cr20Ta20 which can also be denoted as WMoVCrTa.” The values are the explicitly reported nominal overall composition in at.%, not a measured P4h composition. Table 4 does not report an overall EDS composition for 4 h. Regional and phase compositions are excluded.",
+            "Processing_Source_Text": "Section 3, page 3 reports equiatomic elemental powders, a PULVERISETTE 6 high-energy mono ball mill, a ceramic vial, 10 mm zirconia balls weighing 4 g each, dry milling without a process control agent under Ar, a 30 g initial powder mixture, a 10:1 ball-to-powder ratio, 250 RPM, and 20 min relaxation after each milling hour. Sampling was performed after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h during a 64 h program. Approximately 2 g was removed at each interval, with balls removed to approximately preserve the ratio. P4h is the sample collected after 4 h; subsequent milling of the remaining mixture is not assigned to this sample. Starting powder specifications are from Table 2, page 4. No subsequent processing is reported for P4h. No values are extracted from figures."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "Mechanical alloying using a high-energy mono ball mill",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "None",
+                "Matrix_1_Code": 0,
+                "Matrix_2_Name": "None",
+                "Matrix_2_Code": 0,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "P4h is the as-milled powder collected after 4 h. Section 4.1.2, page 4: “The fracture lines (shown by arrow mark) in the micrograph of 4 h milled powder indicate the evidence of fracture mechanism in the powder particles.” The authors also describe increasingly regular morphology and decreasing powder particle size during milling through 32 h. Table 3, page 4 reports d(0.5) = 29.1 under the extracted heading “d (0.5) in mm” and a uniformity coefficient of 3.46 for 4 h. These are particle-size results, not grain sizes; the extracted unit is not reinterpreted as μm. Section 4.1.3, page 7 reports that V reflections vanish after 4 h, while W, Mo, Cr and Ta peaks decrease in intensity and broaden during progressive milling. No alloy matrix or precipitate is identified specifically for P4h. None/code 0 denotes an unused slot, not absence of elemental crystalline constituents. No numerical 4 h crystallite size is available in the supplied text or attached images. No dimensions or additional features are independently measured from Fig. 2(b)."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Not Reported",
+                        "Strain_Rate_per_s": "Not Reported",
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "No mechanical test or numerical mechanical property is reported for P4h. This is a missing-data placeholder, not an identified testing condition. Sections 3 and 4.2.3 assign compression and hardness measurements to alloy ingots fabricated from 64 h powder. Section 4.1.2, page 4 reports fracture lines in the 4 h powder and discusses milling-related plastic deformation, work hardening and fracture. These are processing observations, not mechanical-test properties or an identified plastic strain-accommodation mechanism. No ingot test results, specimen dimensions or deformation mechanisms are transferred to P4h."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "P8h — Powder mechanically alloyed for 8 h": {
+        "composition_processing": {
+            "Material": "P8h — Powder mechanically alloyed for 8 h",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "V": 20,
+                "Cr": 20,
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "Not Reported",
+                "Nb": "Not Reported",
+                "Mo": 20,
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": 20,
+                "W": 20,
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": null,
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Mechanical alloying using a high-energy mono ball mill",
+                    "Atmosphere": "Ar atmosphere during milling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Sample removed after 8 h from the reported mechanical-alloying program. Equipment: PULVERISETTE 6, FRITSCH, Germany. Milling speed: 250 RPM. Ceramic vial; zirconia balls of 10 mm diameter and 4 g each. Initial powder mixture: 30 g. Ball-to-powder weight ratio: 10:1. Dry milling without a process control agent. Relaxation time: 20 min after each hour of milling. The program continued for 64 h, with sampling after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h. Approximately 2 g was removed at each sampling interval, and milling balls were removed to approximately maintain the 10:1 ratio. Table 2 starting powders: W, 325 mesh, 99.0%; Mo, 150 mm, 99.9%; V, 325 mesh, 99.5%; Cr, 60–100 mesh, 99.0%; Ta, 60–100 mesh, 99.9%. The extracted Mo size unit is retained as mm; mesh sizes are not converted to μm. Milling chamber pressure is Not Reported."
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": []
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Section 2.1, page 2: “These elements were selected in equiatomic proportion as W20Mo20V20Cr20Ta20 which can also be denoted as WMoVCrTa.” The values are the explicitly reported nominal overall composition in at.%, not a measured P8h composition. Table 4 does not report an overall EDS composition for 8 h. Regional and phase compositions are excluded.",
+            "Processing_Source_Text": "Section 3, page 3 reports equiatomic elemental powders, a PULVERISETTE 6 high-energy mono ball mill, a ceramic vial, 10 mm zirconia balls weighing 4 g each, dry milling without a process control agent under Ar, a 30 g initial powder mixture, a 10:1 ball-to-powder ratio, 250 RPM, and 20 min relaxation after each milling hour. Sampling was performed after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h during a 64 h program. Approximately 2 g was removed at each interval, with balls removed to approximately preserve the ratio. P8h is the sample collected after 8 h; subsequent milling of the remaining mixture is not assigned to this sample. Starting powder specifications are from Table 2, page 4. No subsequent processing is reported for P8h. No values are extracted from figures."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "Mechanical alloying using a high-energy mono ball mill",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "None",
+                "Matrix_1_Code": 0,
+                "Matrix_2_Name": "None",
+                "Matrix_2_Code": 0,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "P8h is the as-milled powder collected after 8 h. Section 4.1.2, pages 4–6: “The micrograph of 8 and 16 h milled powders show further refinement of powder particles.” Table 3, page 4 reports d(0.5) = 28.4 under the extracted heading “d (0.5) in mm” and a uniformity coefficient of 3.51 for 8 h. These are powder particle-size results, not grain sizes; the extracted unit is not reinterpreted as μm. No alloy matrix or precipitate is identified specifically for P8h. None/code 0 denotes an unused slot, not absence of elemental crystalline constituents. The 64 h alloy-phase assignments and the 32 h crystallite sizes are not transferred to P8h. Fig. 7 is not among the attached images, and no numerical 8 h crystallite size is available in the supplied text. No dimensions or additional features are independently measured from Fig. 2(c)."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Not Reported",
+                        "Strain_Rate_per_s": "Not Reported",
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "No mechanical test or test-specific plastic deformation mechanism is reported for P8h. This is a missing-data placeholder, not an identified testing condition. Sections 3 and 4.2.3 assign compression and hardness measurements to alloy ingots fabricated from 64 h powder, not P8h. The general milling discussion of plastic deformation, work hardening, fracture and cold welding provides no numerical mechanical property or classified mechanical-test deformation mechanism for P8h. No ingot results or specimen dimensions are transferred to this powder condition."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "P16h — Powder mechanically alloyed for 16 h": {
+        "composition_processing": {
+            "Material": "P16h — Powder mechanically alloyed for 16 h",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "V": 28.0,
+                "Cr": 13.6,
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "Not Reported",
+                "Nb": "Not Reported",
+                "Mo": 22.3,
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": 19.0,
+                "W": 17.1,
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": null,
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Mechanical alloying using a high-energy mono ball mill",
+                    "Atmosphere": "Ar atmosphere during milling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Sample removed after 16 h from the reported mechanical-alloying program. Equipment: PULVERISETTE 6, FRITSCH, Germany. Milling speed: 250 RPM. Ceramic vial; zirconia balls of 10 mm diameter and 4 g each. Initial powder mixture: 30 g. Ball-to-powder weight ratio: 10:1. Dry milling without a process control agent. Relaxation time: 20 min after each hour of milling. The program continued for 64 h, with sampling after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h. Approximately 2 g was removed at each sampling interval, and milling balls were removed to approximately maintain the 10:1 ratio. Table 2 starting powders: W, 325 mesh, 99.0%; Mo, 150 mm, 99.9%; V, 325 mesh, 99.5%; Cr, 60–100 mesh, 99.0%; Ta, 60–100 mesh, 99.9%. The extracted Mo size unit is retained as mm; mesh sizes are not converted to μm. Milling chamber pressure is Not Reported."
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": []
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Table 4, page 5, “Average atomic percentage of elements in milled WMoVCrTa powders,” reports the 16 h powder composition as W 17.1, Mo 22.3, V 28.0, Cr 13.6 and Ta 19.0 at.%. Section 4.1.2, pages 6–7 states that the powder compositions in Table 4 are average EDS atomic percentages from five readings. These measured powder-composition values take priority over nominal equiatomic values and Fig. 3(a). They are not ingot phase compositions.",
+            "Processing_Source_Text": "Section 3, page 3 reports equiatomic elemental powders, a PULVERISETTE 6 high-energy mono ball mill, a ceramic vial, 10 mm zirconia balls weighing 4 g each, dry milling without a process control agent under Ar, a 30 g initial powder mixture, a 10:1 ball-to-powder ratio, 250 RPM, and 20 min relaxation after each milling hour. Sampling was performed after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h during a 64 h program. Approximately 2 g was removed at each interval, with balls removed to approximately preserve the ratio. P16h is the sample collected after 16 h; subsequent milling of the remaining mixture is not assigned to this sample. Starting powder specifications are from Table 2, page 4. No subsequent processing is reported for P16h. No values are extracted from figures."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "Mechanical alloying using a high-energy mono ball mill",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "None",
+                "Matrix_1_Code": 0,
+                "Matrix_2_Name": "None",
+                "Matrix_2_Code": 0,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "P16h is the as-milled powder collected after 16 h. Section 4.1.2, pages 4–6 reports further powder-particle refinement in the 8 h and 16 h micrographs. Table 3, page 4 reports d(0.5) = 27.4 under the extracted heading “d (0.5) in mm” and a uniformity coefficient of 8.72 for 16 h. These are powder particle-size results, not grain or crystallite sizes; the extracted unit is not reinterpreted as μm. Section 4.1.3, page 7 describes progressive broadening and intensity reduction of W, Mo, Cr and Ta reflections, attributed to crystallite refinement and decreased crystallinity. No alloy matrix or precipitate is identified specifically for P16h. None/code 0 denotes an unused slot, not absence of elemental crystalline constituents. The 64 h phase assignments and the 32 h numerical crystallite sizes are not transferred to P16h. Fig. 7 is not among the attached images, and no numerical 16 h crystallite size is available in the supplied text. No dimensions or additional features are independently measured from Fig. 2(d)."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Not Reported",
+                        "Strain_Rate_per_s": "Not Reported",
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "No mechanical test or test-specific plastic deformation mechanism is reported for P16h. This is a missing-data placeholder, not an identified testing condition. Sections 3 and 4.2.3 assign compression and hardness measurements to subsequently fabricated alloy ingots. The general milling discussion of plastic deformation, work hardening, fragmentation and cold welding is not a numerical mechanical property or a classified mechanical-test deformation mechanism for P16h. No ingot results, test conditions or specimen dimensions are transferred to P16h."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "P32h — Powder mechanically alloyed for 32 h": {
+        "composition_processing": {
+            "Material": "P32h — Powder mechanically alloyed for 32 h",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "V": 24.0,
+                "Cr": 15.7,
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "Not Reported",
+                "Nb": "Not Reported",
+                "Mo": 21.8,
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": 16.4,
+                "W": 22.1,
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": null,
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Mechanical alloying using a high-energy mono ball mill",
+                    "Atmosphere": "Ar atmosphere during milling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Sample removed after 32 h from the reported mechanical-alloying program. Equipment: PULVERISETTE 6, FRITSCH, Germany. Milling speed: 250 RPM. Ceramic vial; zirconia balls of 10 mm diameter and 4 g each. Initial powder mixture: 30 g. Ball-to-powder weight ratio: 10:1. Dry milling without a process control agent. Relaxation time: 20 min after each hour of milling. The program continued for 64 h, with sampling after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h. Approximately 2 g was removed at each sampling interval, and milling balls were removed to approximately maintain the 10:1 ratio. Table 2 starting powders: W, 325 mesh, 99.0%; Mo, 150 mm, 99.9%; V, 325 mesh, 99.5%; Cr, 60–100 mesh, 99.0%; Ta, 60–100 mesh, 99.9%. The extracted Mo size unit is retained as mm; mesh sizes are not converted to μm. Milling chamber pressure is Not Reported."
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": []
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Table 4, page 5, “Average atomic percentage of elements in milled WMoVCrTa powders,” reports the 32 h powder composition as W 22.1, Mo 21.8, V 24.0, Cr 15.7 and Ta 16.4 at.%. Section 4.1.2, pages 6–7 states that the powder compositions in Table 4 are average EDS atomic percentages from five readings. These measured powder-composition values take priority over nominal equiatomic values. They are not ingot phase compositions.",
+            "Processing_Source_Text": "Section 3, page 3 reports equiatomic elemental powders, a PULVERISETTE 6 high-energy mono ball mill, a ceramic vial, 10 mm zirconia balls weighing 4 g each, dry milling without a process control agent under Ar, a 30 g initial powder mixture, a 10:1 ball-to-powder ratio, 250 RPM, and 20 min relaxation after each milling hour. Sampling was performed after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h during a 64 h program. Approximately 2 g was removed at each interval, with balls removed to approximately preserve the ratio. P32h is the sample collected after 32 h; subsequent milling of the remaining mixture is not assigned to this sample. Starting powder specifications are from Table 2, page 4. No subsequent processing is reported for P32h. No values are extracted from figures."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "Mechanical alloying using a high-energy mono ball mill",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "None",
+                "Matrix_1_Code": 0,
+                "Matrix_2_Name": "None",
+                "Matrix_2_Code": 0,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "P32h is the as-milled powder collected after 32 h. Section 4.1.2, page 6: “Milling the powders to 32 h results in super fine particles with more regular shapes.” Section 4.1.3, page 8: “After 32 h of milling, the average crystallite sizes of Ta, Mo, W, and Cr were determined to be 11 nm, 32 nm, 17 nm and 15 nm respectively.” The authors describe the powder as nanocrystalline and state that the V crystallite size could not be determined. These constituent crystallite sizes are retained here rather than converted into a single grain-size measurement. Table 3, page 4 reports d(0.5) = 25.1 under the extracted heading “d (0.5) in mm” and a uniformity coefficient of 9.15. Particle size is not grain size, and the extracted unit is not reinterpreted as μm. No alloy matrix or precipitate is identified specifically for P32h. None/code 0 denotes an unused slot, not absence of elemental crystalline constituents. The BCC1, BCC2 and unknown-phase assignments explicitly reported for 64 h are not transferred to P32h. No dimensions or additional features are independently measured from Fig. 2(e)."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Not Reported",
+                        "Strain_Rate_per_s": "Not Reported",
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "No mechanical test or test-specific plastic deformation mechanism is reported for P32h. This is a missing-data placeholder, not an identified testing condition. Sections 3 and 4.2.3 assign compression and hardness measurements to ingots fabricated from 64 h powder. Section 4.1 discusses milling-related plastic deformation, work hardening, fragmentation and cold welding, but provides no numerical mechanical property or classified mechanical-test deformation mechanism for P32h. No ingot results, test conditions or specimen dimensions are transferred to this powder condition."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "P64h — Powder mechanically alloyed for 64 h": {
+        "composition_processing": {
+            "Material": "P64h — Powder mechanically alloyed for 64 h",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "V": 20.0,
+                "Cr": 19.8,
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "Not Reported",
+                "Nb": "Not Reported",
+                "Mo": 20.8,
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": 19.5,
+                "W": 19.9,
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": null,
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Mechanical alloying using a high-energy mono ball mill",
+                    "Atmosphere": "Ar atmosphere during milling",
+                    "Number_of_Remelts": "Not Reported",
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "As-milled powder after 64 h; no compaction, melting or ingot heat treatment is included in this material state. Equipment: PULVERISETTE 6, FRITSCH, Germany. Milling speed: 250 RPM. Ceramic vial; zirconia balls of 10 mm diameter and 4 g each. Initial powder mixture: 30 g. Ball-to-powder weight ratio: 10:1. Dry milling without a process control agent. Relaxation time: 20 min after each hour of milling. Sampling intervals: 15 min, 4 h, 8 h, 16 h, 32 h and 64 h. Approximately 2 g was removed at each sampling interval, and milling balls were removed to approximately maintain the 10:1 ratio. Table 2 starting powders: W, 325 mesh, 99.0%; Mo, 150 mm, 99.9%; V, 325 mesh, 99.5%; Cr, 60–100 mesh, 99.0%; Ta, 60–100 mesh, 99.9%. The extracted Mo size unit is retained as mm; mesh sizes are not converted to μm. Milling chamber pressure is Not Reported."
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": []
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Table 4, page 5 reports the 64 h powder composition as W 19.9, Mo 20.8, V 20.0, Cr 19.8 and Ta 19.5 at.%. Section 4.1.2, pages 6–7 states that these are average EDS atomic percentages from five readings. Table 4 takes priority over Fig. 3(b), which prints Mo 20.9 at.%. No composition value is taken from that figure. These are overall powder-composition data, not local ingot phase compositions.",
+            "Processing_Source_Text": "Section 3, page 3 reports equiatomic elemental powders, a PULVERISETTE 6 high-energy mono ball mill, a ceramic vial, 10 mm zirconia balls weighing 4 g each, dry milling without a process control agent under Ar, a 30 g initial powder mixture, a 10:1 ball-to-powder ratio, 250 RPM, and 20 min relaxation after each milling hour. The program continued for 64 h with sampling after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h. Approximately 2 g was removed at each interval, with balls removed to approximately preserve the ratio. Starting powder specifications are from Table 2, page 4. Compaction, arc melting and heat treatment describe fabrication of the ingots and are not assigned to the as-milled P64h state. No values are extracted from figures."
+        },
+        "processing_route": {
+            "Route": [],
+            "Route_String": "Mechanical alloying using a high-energy mono ball mill",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "BCC1 — major phase",
+                "Matrix_1_Code": 7,
+                "Matrix_2_Name": "BCC2 — minor phase",
+                "Matrix_2_Code": 7,
+                "Matrix_3_Name": "Unknown multi-component phase",
+                "Matrix_3_Code": "Not Reported"
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "P64h is the as-milled powder before compaction or ingot fabrication. Section 4.1.3, pages 7–8 explicitly reports a major BCC1 phase, a minor BCC2 phase and an unknown multi-component phase. These reported constituent phases are retained in the matrix-phase inventory without asserting that all three form continuous matrices. BCC1 and BCC2 have lattice parameters of 3.16 Å and 2.88 Å, respectively. The unknown phase exists but its crystal structure is not identified, so its classification is Not Reported, not 0. No precipitate role or precipitation mechanism is reported for any powder phase. Phase-specific compositions, sizes and volume fractions are Not Reported. Section 4.1.2, pages 6–7 reports cold-welded particle features and homogeneous elemental distribution after 64 h. Section 4.1.1 describes agglomeration and increasing particle size after 32 h. Table 3 reports d(0.5) = 32.9 under the extracted heading “d (0.5) in mm” and a uniformity coefficient of 19.45; these are not grain sizes, and the extracted unit is not reinterpreted as μm. Section 4.1.3 qualitatively identifies distortion and expansion of the Ta lattice, but reports no numerical lattice-distortion magnitude. The numerical constituent crystallite sizes given for 32 h are not transferred to P64h. All extracted observations and phase identities are stated in the text; no phases or dimensions are independently determined from images or diffraction patterns."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Not Reported",
+                        "Strain_Rate_per_s": "Not Reported",
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "No mechanical test is reported on the as-milled P64h powder. This is a missing-data placeholder, not an identified testing condition. Sections 3 and 4.2.3 assign compression and Vickers hardness measurements to subsequently fabricated alloy ingots. Section 4.1.2 reports cold-welded particle features after 64 h, while the general milling discussion describes plastic deformation, work hardening, brittleness and fracture. These are qualitative processing observations, not measured P64h mechanical properties or a classified mechanical-test plastic deformation mechanism. Ingot test results and specimen dimensions are excluded."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "I-bulk — Heat-treated alloy ingot": {
+        "composition_processing": {
+            "Material": "I-bulk — Heat-treated alloy ingot",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "V": 20,
+                "Cr": 20,
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "Not Reported",
+                "Nb": "Not Reported",
+                "Mo": 20,
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": 20,
+                "W": 20,
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": null,
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Mechanical alloying followed by vacuum arc melting",
+                    "Atmosphere": "Ar during mechanical alloying; high-purity Ar during vacuum arc melting",
+                    "Number_of_Remelts": 5,
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Fabrication sequence: 64 h mechanical alloying → cold isostatic compaction at 276 MPa → vacuum arc melting under high-purity Ar → heat treatment at 900 °C for 48 h. The authors state that melting was repeated five times for chemical homogeneity. Arc-melting temperature, holding time, chamber pressure and cooling rate are Not Reported. Milling precursor: PULVERISETTE 6, FRITSCH, Germany; ceramic vial; zirconia balls of 10 mm diameter and 4 g each; 30 g initial mixture; 10:1 ball-to-powder weight ratio; 250 RPM; dry milling without a process control agent under Ar; 20 min relaxation after each milling hour. Sampling was performed after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h, removing approximately 2 g and enough balls to approximately maintain the ratio. Table 2 starting powders: W, 325 mesh, 99.0%; Mo, 150 mm, 99.9%; V, 325 mesh, 99.5%; Cr, 60–100 mesh, 99.0%; Ta, 60–100 mesh, 99.9%. The extracted Mo size unit is retained as mm; mesh sizes are not converted to μm."
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 2,
+                            "Type": "Heat treatment; specific treatment designation Not Reported",
+                            "Temperature_C": 900,
+                            "Holding_Time_hr": 48,
+                            "Cooling_Method": "Not Reported",
+                            "Heating_Rate_C_per_s": "Not Reported",
+                            "Cooling_Rate_C_per_s": "Not Reported"
+                        }
+                    ],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 1,
+                            "Method": "Cold isostatic pressing/compaction",
+                            "Parameters": {
+                                "Applied pressure": "276 MPa",
+                                "Temperature": "Not Reported",
+                                "Holding time": "Not Reported",
+                                "Heating rate": "Not Reported",
+                                "Cooling rate": "Not Reported",
+                                "Atmosphere": "Not Reported",
+                                "Equipment": "CP360, American Isostatic Press, USA",
+                                "Sequence detail": "Applied to the 64 h milled powder before vacuum arc melting",
+                                "Record": "O1"
+                            }
+                        }
+                    ]
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Section 2.1, page 2 explicitly reports the intended overall composition W20Mo20V20Cr20Ta20 in equiatomic proportion. No measured overall composition of the complete ingot is reported. Accordingly, these are nominal overall at.% values. Table 4 measurements belong to milled powder, and Table 5 and Fig. 10 contain local ingot phase compositions; none is substituted for the ingot's overall composition.",
+            "Processing_Source_Text": "Section 3, page 3 reports mechanical alloying for 64 h, followed by cold isostatic compaction at 276 MPa using CP360, American Isostatic Press, USA, and then vacuum arc melting under high-purity Ar. “To obtain good chemical homogeneity for the alloy, the melting was repeated for five times.” The arc-melted ingots were sealed under high vacuum in quartz tubes and heat-treated in an OKAY, BYSAKH & CO, India muffle furnace at 900 °C for 48 h. Cooling method and heating/cooling rates are not reported. Cold compaction precedes arc melting; it is retained in Other_Post_Processing as a precursor operation. Global_Step numbers order the listed non-synthesis operations, while Route_String gives the complete fabrication sequence. No values are extracted from figures."
+        },
+        "processing_route": {
+            "Route": [
+                {
+                    "Global_Step": 1,
+                    "Category": "Other_Post_Processing",
+                    "Category_Step": 1,
+                    "Type": "Cold isostatic pressing/compaction"
+                },
+                {
+                    "Global_Step": 2,
+                    "Category": "Heat_Treatment",
+                    "Category_Step": 1,
+                    "Type": "Heat treatment; specific treatment designation Not Reported"
+                }
+            ],
+            "Route_String": "Mechanical alloying followed by vacuum arc melting → Cold isostatic pressing/compaction → Heat treatment; specific treatment designation Not Reported",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "Phase A (BCC1), W–Mo-rich dendritic phase",
+                "Matrix_1_Code": 7,
+                "Matrix_2_Name": "Phase C (BCC2), interdendritic phase",
+                "Matrix_2_Code": 7,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "Phase B — Ta-rich Laves secondary phase",
+                "Classification_Code": 11,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "W 6.0, Mo 2.2, V 8.1, Cr 7.2, Ta 76.5 at.%",
+                "Morphology": "Black round segregated phase accommodated inside interdendritic Phase C"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "This characterization concerns the alloy ingot after arc melting and heat treatment at 900 °C for 48 h, examined on polished sections. Section 4.2.1, page 8 identifies dendritic Phase A, interdendritic Phase C and black round Phase B segregated inside Phase C. Sections 4.2.2, pages 8–9 identify these as major BCC1, minor BCC2 and a minor Ta-rich Laves phase, respectively. The Laves phase is retained in the first secondary-phase/precipitate slot to represent the reported dispersed phase; the authors attribute it to segregation and do not establish a precipitation mechanism. No other dispersed phase is identified. Table 5, page 10 gives average EDS compositions in at.%: Phase A, W 52.6, Mo 24.9, V 3.4, Cr 2.2, Ta 16.9; Phase B, W 6.0, Mo 2.2, V 8.1, Cr 7.2, Ta 76.5; Phase C, W 17.2, Mo 23.3, V 11.3, Cr 15.3, Ta 32.9. These are phase compositions, not the complete-material composition. Section 4.2.1 explicitly reports approximately 86%, 4% and 9% as area percentages for A, B and C, averaged over 10 optical micrographs. They are not volume fractions and are neither converted nor normalized. BCC1 and BCC2 lattice parameters are 3.05 Å and 2.85 Å. A small BCC1 lattice contraction relative to the powder is reported, but no numerical lattice-distortion measure is given. Small pores are reported without pore size or quantitative porosity. Powder particle and crystallite sizes are excluded. All extracted information comes from text or Table 5; no dimensions, fractions or phase identities are independently determined from images."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": 3,
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Uniaxial compression",
+                        "Strain_Rate_per_s": "Not Reported",
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": 3,
+                        "Compression_Specimen_Height_mm": 6,
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": 995,
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                },
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Indentation — Vickers microhardness",
+                        "Strain_Rate_per_s": "Not Reported",
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "773 ± 20 HV0.5"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "The two records summarize properties of the heat-treated ingot measured on separately prepared compression and polished indentation specimens. They are the same experiments detailed under I-compression and I-polished, not additional independent tests. Record 0: Section 3, page 3 reports cylindrical Ø3 × 6 mm specimens cut by WEDM and room-temperature uniaxial compression using MEDIAN 250, BISS, India. No numerical room temperature, strain rate or testing standard is given. Section 4.2.3, page 9: “The peak compressive stress of the alloy was found to be 995 MPa at peak strain of 6.2%.” The 995 MPa value is the peak engineering compressive stress. The 6.2% value is engineering strain at peak stress, not an explicitly measured plastic ductility or fracture strain; it is retained here rather than assigned to the ductility field. The height-to-diameter ratio is not explicitly reported and is not calculated. Post-failure FESEM observations of shear lines are described as brittle failure, not a plastic deformation mechanism. Solid solution strengthening is an interpretation of strength, not an identified strain-accommodation mechanism. Record 1: Sections 3 and 4.2.3 report Vickers microhardness using MVH-S Auto, Omni Tech, India, a 500 g load and 15 s dwell, with overall hardness averaged over 10 readings. Table 6, page 12 reports overall hardness 773 ± 20 HV0.5 and phase-specific hardnesses: A (BCC1), 802 ± 16 HV0.5; B (Ta-rich), 396 ± 52 HV0.5; C (BCC2), 670 ± 32 HV0.5. The phase-specific values are local hardnesses, not additional overall-alloy hardness values. Indentation temperature and specimen dimensions are not reported. Section 4.2.3 reports small indentation cracks in Phase B and no detected cracks in A or C, but no classified plastic deformation mechanism or numerical phase ductility. All values and damage observations are stated in text or Table 6; no field value is extracted from figures."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/1",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "I-compression — Heat-treated ingot-derived cylindrical compression specimen; Ø3 × 6 mm; room-temperature testing": {
+        "composition_processing": {
+            "Material": "I-compression — Heat-treated ingot-derived cylindrical compression specimen; Ø3 × 6 mm; room-temperature testing",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "V": 20,
+                "Cr": 20,
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "Not Reported",
+                "Nb": "Not Reported",
+                "Mo": 20,
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": 20,
+                "W": 20,
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": null,
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Mechanical alloying followed by vacuum arc melting",
+                    "Atmosphere": "Ar during mechanical alloying; high-purity Ar during vacuum arc melting",
+                    "Number_of_Remelts": 5,
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Fabrication sequence: 64 h mechanical alloying → cold isostatic compaction at 276 MPa → vacuum arc melting under high-purity Ar → heat treatment at 900 °C for 48 h → WEDM of cylindrical compression specimens. The authors state that melting was repeated five times for chemical homogeneity. Arc-melting temperature, holding time, chamber pressure and cooling rate are Not Reported. Milling precursor: PULVERISETTE 6, FRITSCH, Germany; ceramic vial; zirconia balls of 10 mm diameter and 4 g each; 30 g initial mixture; 10:1 ball-to-powder weight ratio; 250 RPM; dry milling without a process control agent under Ar; 20 min relaxation after each milling hour. Sampling was performed after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h, removing approximately 2 g and enough balls to approximately maintain the ratio. Table 2 starting powders: W, 325 mesh, 99.0%; Mo, 150 mm, 99.9%; V, 325 mesh, 99.5%; Cr, 60–100 mesh, 99.0%; Ta, 60–100 mesh, 99.9%. The extracted Mo size unit is retained as mm; mesh sizes are not converted to μm."
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 2,
+                            "Type": "Heat treatment; specific treatment designation Not Reported",
+                            "Temperature_C": 900,
+                            "Holding_Time_hr": 48,
+                            "Cooling_Method": "Not Reported",
+                            "Heating_Rate_C_per_s": "Not Reported",
+                            "Cooling_Rate_C_per_s": "Not Reported"
+                        }
+                    ],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 1,
+                            "Method": "Cold isostatic pressing/compaction",
+                            "Parameters": {
+                                "Applied pressure": "276 MPa",
+                                "Temperature": "Not Reported",
+                                "Holding time": "Not Reported",
+                                "Heating rate": "Not Reported",
+                                "Cooling rate": "Not Reported",
+                                "Atmosphere": "Not Reported",
+                                "Equipment": "CP360, American Isostatic Press, USA",
+                                "Sequence detail": "Applied to the 64 h milled powder before vacuum arc melting",
+                                "Record": "O1"
+                            }
+                        },
+                        {
+                            "Step": 2,
+                            "Global_Step": 3,
+                            "Method": "Wire electro-discharge machining (WEDM)",
+                            "Parameters": {
+                                "Product geometry": "Cylindrical specimen, Ø3 × 6 mm",
+                                "Temperature": "Not Reported",
+                                "Processing time": "Not Reported",
+                                "Electrical/process settings": "Not Reported",
+                                "Machining speed": "Not Reported",
+                                "Atmosphere/process medium": "Not Reported",
+                                "Record": "O2 — Compression-specimen machining"
+                            }
+                        }
+                    ]
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Section 2.1, page 2 explicitly reports the intended overall composition W20Mo20V20Cr20Ta20 in equiatomic proportion. No measured overall composition of the complete ingot or compression specimen is reported. Accordingly, these are nominal overall at.% values inherited from the ingot formulation. Table 4 measurements belong to milled powder, and Table 5 and Fig. 10 contain local ingot phase compositions; none is substituted for the specimen's overall composition.",
+            "Processing_Source_Text": "Section 3, page 3 reports 64 h mechanical alloying → cold isostatic compaction at 276 MPa in CP360, American Isostatic Press, USA → vacuum arc melting under high-purity Ar with melting repeated five times → heat treatment at 900 °C for 48 h. For heat treatment, ingots were sealed under high vacuum in quartz tubes and placed in an OKAY, BYSAKH & CO, India muffle furnace. Cooling method and heating/cooling rates are not reported. Cylindrical Ø3 × 6 mm compression specimens were cut from the ingots using WEDM. Cold compaction precedes arc melting; it is retained in Other_Post_Processing as a precursor operation. Global_Step numbers order the listed non-synthesis operations, while Route_String gives the complete fabrication sequence. The separate paper- and cloth-polishing preparation for hardness specimens is not assigned to I-compression. No values are extracted from figures."
+        },
+        "processing_route": {
+            "Route": [
+                {
+                    "Global_Step": 1,
+                    "Category": "Other_Post_Processing",
+                    "Category_Step": 1,
+                    "Type": "Cold isostatic pressing/compaction"
+                },
+                {
+                    "Global_Step": 2,
+                    "Category": "Heat_Treatment",
+                    "Category_Step": 1,
+                    "Type": "Heat treatment; specific treatment designation Not Reported"
+                },
+                {
+                    "Global_Step": 3,
+                    "Category": "Other_Post_Processing",
+                    "Category_Step": 2,
+                    "Type": "Wire electro-discharge machining (WEDM)"
+                }
+            ],
+            "Route_String": "Mechanical alloying followed by vacuum arc melting → Cold isostatic pressing/compaction → Heat treatment; specific treatment designation Not Reported → Wire electro-discharge machining (WEDM)",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "BCC1 — Phase A",
+                "Matrix_1_Code": 7,
+                "Matrix_2_Name": "BCC2 — Phase C",
+                "Matrix_2_Code": 7,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "Phase B — Ta-rich Laves secondary phase",
+                "Classification_Code": 11,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "W 6.0, Mo 2.2, V 8.1, Cr 7.2, Ta 76.5 at.%",
+                "Morphology": "Black round segregated phase accommodated inside interdendritic Phase C"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "The initial phase characterization is reported for the heat-treated ingot from which the compression specimen was cut, not as a separate post-compression phase measurement. Sections 4.2.1–4.2.2, pages 8–9 identify dendritic Phase A as major BCC1, interdendritic Phase C as minor BCC2, and black round Phase B inside C as a minor Ta-rich Laves phase. The Laves phase is retained in the first secondary-phase/precipitate slot to represent the reported dispersed phase; its reported origin is segregation, and precipitation is not established. Table 5, page 10 gives average EDS compositions in at.%: A, W 52.6, Mo 24.9, V 3.4, Cr 2.2, Ta 16.9; B, W 6.0, Mo 2.2, V 8.1, Cr 7.2, Ta 76.5; C, W 17.2, Mo 23.3, V 11.3, Cr 15.3, Ta 32.9. Section 4.2.1 reports approximately 86%, 4% and 9% as area percentages for A, B and C, not volume fractions. BCC1 and BCC2 lattice parameters are 3.05 Å and 2.85 Å. Small pores and a small BCC1 lattice contraction are qualitatively reported, but quantitative porosity, pore sizes and lattice-distortion magnitude are not reported. Section 4.2.3, pages 9–11 separately reports shear lines on the post-compression fracture surface and identifies brittle failure; no post-compression phase or defect measurements are provided. Powder crystallite and particle sizes are excluded. All extracted phase and fracture information is stated in text or tables; no dimensions or features are independently measured from images."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": 3,
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Uniaxial compression",
+                        "Strain_Rate_per_s": "Not Reported",
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": 6,
+                        "Compression_Indentation_Specimen_Diameter_mm": 3,
+                        "Compression_Specimen_Height_mm": 6,
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": 995,
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "Not Reported"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "One compression condition is reported for the Ø3 × 6 mm cylindrical ingot-derived specimens. Section 3, page 3 assigns specimen preparation to WEDM and testing to a MEDIAN 250, BISS, India universal testing machine at room temperature. The cylindrical axial length/height is 6 mm and diameter is 3 mm. No numerical testing temperature, strain rate, standard or explicitly stated height-to-diameter ratio is provided. Section 4.2.3, page 9: “The peak compressive stress of the alloy was found to be 995 MPa at peak strain of 6.2%.” The strength field contains this reported peak engineering compressive stress. The 6.2% value is engineering strain at peak stress; it is not explicitly plastic ductility or fracture strain and is retained here instead of being assigned to Compressive_Ductility_%. Section 4.2.3, pages 9–11 reports post-failure FESEM shear lines and identifies brittle failure. This does not establish shear banding, slip or another plastic deformation mechanism. Solid solution strengthening is proposed to explain strength, not identified as an operating strain-accommodation mechanism. Separate Vickers measurements on polished specimens are not transferred into this compression record. All results and fracture observations are stated in text; no values are extracted from Fig. 12."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    },
+    "I-polished — Heat-treated, cut and polished ingot-derived sample for hardness/microstructural examination; specimen geometry Not Reported": {
+        "composition_processing": {
+            "Material": "I-polished — Heat-treated, cut and polished ingot-derived sample for hardness/microstructural examination; specimen geometry Not Reported",
+            "Composition_at%": {
+                "B": "Not Reported",
+                "Al": "Not Reported",
+                "Si": "Not Reported",
+                "Ti": "Not Reported",
+                "V": 20,
+                "Cr": 20,
+                "Mn": "Not Reported",
+                "Fe": "Not Reported",
+                "Co": "Not Reported",
+                "Ni": "Not Reported",
+                "Cu": "Not Reported",
+                "Nb": "Not Reported",
+                "Mo": 20,
+                "Tc": "Not Reported",
+                "Ru": "Not Reported",
+                "Rh": "Not Reported",
+                "Hf": "Not Reported",
+                "Ta": 20,
+                "W": 20,
+                "Re": "Not Reported",
+                "Os": "Not Reported",
+                "Ir": "Not Reported",
+                "Zr": "Not Reported",
+                "Others": {
+                    "Elements": null,
+                    "Total": "Not Reported"
+                }
+            },
+            "Processing": {
+                "Synthesis": {
+                    "Additive_Manufacturing": 0,
+                    "Synthesis_Method": "Mechanical alloying followed by vacuum arc melting",
+                    "Atmosphere": "Ar during mechanical alloying; high-purity Ar during vacuum arc melting",
+                    "Number_of_Remelts": 5,
+                    "Holding_Time_min": "Not Reported",
+                    "Holding_Temperature": "Not Reported",
+                    "Melting_Thermal_Parameters": "Not Reported",
+                    "Powder_Size_um": "Not Reported",
+                    "AM_Power_W": "Not Reported",
+                    "AM_Scan_Speed_mm_per_s": "Not Reported",
+                    "AM_Layer_Thickness_um": "Not Reported",
+                    "AM_Hatch_Spacing_mm": "Not Reported",
+                    "AM_Powder_Particle_Size_um": "Not Reported",
+                    "Other_Synthesis_Details": "Fabrication sequence: 64 h mechanical alloying → cold isostatic compaction at 276 MPa → vacuum arc melting under high-purity Ar → heat treatment at 900 °C for 48 h → cutting → paper polishing → cloth polishing. The authors state that melting was repeated five times for chemical homogeneity. Arc-melting temperature, holding time, chamber pressure and cooling rate are Not Reported. Milling precursor: PULVERISETTE 6, FRITSCH, Germany; ceramic vial; zirconia balls of 10 mm diameter and 4 g each; 30 g initial mixture; 10:1 ball-to-powder weight ratio; 250 RPM; dry milling without a process control agent under Ar; 20 min relaxation after each milling hour. Sampling was performed after 15 min, 4 h, 8 h, 16 h, 32 h and 64 h, removing approximately 2 g and enough balls to approximately maintain the ratio. Table 2 starting powders: W, 325 mesh, 99.0%; Mo, 150 mm, 99.9%; V, 325 mesh, 99.5%; Cr, 60–100 mesh, 99.0%; Ta, 60–100 mesh, 99.9%. The extracted Mo size unit is retained as mm; mesh sizes are not converted to μm."
+                },
+                "Post_Processing": {
+                    "Heat_Treatment": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 2,
+                            "Type": "Heat treatment; specific treatment designation Not Reported",
+                            "Temperature_C": 900,
+                            "Holding_Time_hr": 48,
+                            "Cooling_Method": "Not Reported",
+                            "Heating_Rate_C_per_s": "Not Reported",
+                            "Cooling_Rate_C_per_s": "Not Reported"
+                        }
+                    ],
+                    "Hot_Cold_Working": [],
+                    "Severe_Plastic_Deformation": [],
+                    "Surface_Treatment": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 4,
+                            "Type": "Polishing with papers of grit sizes 180, 400 and 600",
+                            "Temperature_or_Energy_Input": "Not Reported",
+                            "Time_hr": "Not Reported",
+                            "Process_Intensity": "Not Reported",
+                            "Speed_mm_per_s": "Not Reported",
+                            "Atmosphere": "Not Reported",
+                            "Pressure_MPa": "Not Reported"
+                        },
+                        {
+                            "Step": 2,
+                            "Global_Step": 5,
+                            "Type": "Cloth polishing",
+                            "Temperature_or_Energy_Input": "Not Reported",
+                            "Time_hr": "Not Reported",
+                            "Process_Intensity": "Not Reported",
+                            "Speed_mm_per_s": "Not Reported",
+                            "Atmosphere": "Not Reported",
+                            "Pressure_MPa": "Not Reported"
+                        }
+                    ],
+                    "HIP": {
+                        "HIP": 0,
+                        "Global_Step": "Not Reported",
+                        "Temperature_C": "Not Reported",
+                        "Pressure_MPa": "Not Reported",
+                        "Holding_Time_hr": "Not Reported",
+                        "Heating_Rate_C_per_s": "Not Reported",
+                        "Cooling_Rate_C_per_s": "Not Reported"
+                    },
+                    "Other_Post_Processing": [
+                        {
+                            "Step": 1,
+                            "Global_Step": 1,
+                            "Method": "Cold isostatic pressing/compaction",
+                            "Parameters": {
+                                "Applied pressure": "276 MPa",
+                                "Temperature": "Not Reported",
+                                "Holding time": "Not Reported",
+                                "Heating rate": "Not Reported",
+                                "Cooling rate": "Not Reported",
+                                "Atmosphere": "Not Reported",
+                                "Equipment": "CP360, American Isostatic Press, USA",
+                                "Sequence detail": "Applied to the 64 h milled powder before vacuum arc melting",
+                                "Record": "O1"
+                            }
+                        },
+                        {
+                            "Step": 2,
+                            "Global_Step": 3,
+                            "Method": "Cutting/sectioning; specific method Not Reported",
+                            "Parameters": {
+                                "Specimen geometry": "Not Reported",
+                                "Temperature": "Not Reported",
+                                "Processing time": "Not Reported",
+                                "Cutting speed/settings": "Not Reported",
+                                "Atmosphere/process medium": "Not Reported",
+                                "Record": "O3 — Cutting of polished specimens"
+                            }
+                        }
+                    ]
+                }
+            },
+            "Figure_Derived_Fields": [],
+            "Composition_Source_Text": "Section 2.1, page 2 explicitly reports the intended overall composition W20Mo20V20Cr20Ta20 in equiatomic proportion. No measured overall composition of the complete ingot or polished specimen is reported. Accordingly, these are nominal overall at.% values inherited from the ingot formulation. Table 4 measurements belong to milled powder, and Table 5 and Fig. 10 contain local ingot phase compositions; none is substituted for the polished specimen's overall composition.",
+            "Processing_Source_Text": "Section 3, page 3 reports 64 h mechanical alloying → cold isostatic compaction at 276 MPa using CP360, American Isostatic Press, USA → vacuum arc melting under high-purity Ar with melting repeated five times → heat treatment at 900 °C for 48 h. For heat treatment, ingots were sealed under high vacuum in quartz tubes and placed in an OKAY, BYSAKH & CO, India muffle furnace. Cooling method and heating/cooling rates are not reported. Samples were cut and polished using an AUTOMET 250, BUEHLER, Switzerland auto polishing machine with papers of grit sizes 180, 400 and 600, and then cloth polished. No cutting method or specimen geometry is specified for these polished samples; WEDM and the Ø3 × 6 mm geometry are explicitly associated with compression specimens and are not transferred here. Cold compaction precedes arc melting; it is retained in Other_Post_Processing as a precursor operation. Global_Step numbers order the listed non-synthesis operations, while Route_String gives the complete fabrication sequence. No values are extracted from figures."
+        },
+        "processing_route": {
+            "Route": [
+                {
+                    "Global_Step": 1,
+                    "Category": "Other_Post_Processing",
+                    "Category_Step": 1,
+                    "Type": "Cold isostatic pressing/compaction"
+                },
+                {
+                    "Global_Step": 2,
+                    "Category": "Heat_Treatment",
+                    "Category_Step": 1,
+                    "Type": "Heat treatment; specific treatment designation Not Reported"
+                },
+                {
+                    "Global_Step": 3,
+                    "Category": "Other_Post_Processing",
+                    "Category_Step": 2,
+                    "Type": "Cutting/sectioning; specific method Not Reported"
+                },
+                {
+                    "Global_Step": 4,
+                    "Category": "Surface_Treatment",
+                    "Category_Step": 1,
+                    "Type": "Polishing with papers of grit sizes 180, 400 and 600"
+                },
+                {
+                    "Global_Step": 5,
+                    "Category": "Surface_Treatment",
+                    "Category_Step": 2,
+                    "Type": "Cloth polishing"
+                }
+            ],
+            "Route_String": "Mechanical alloying followed by vacuum arc melting → Cold isostatic pressing/compaction → Heat treatment; specific treatment designation Not Reported → Cutting/sectioning; specific method Not Reported → Polishing with papers of grit sizes 180, 400 and 600 → Cloth polishing",
+            "Issues": []
+        },
+        "microstructure": {
+            "Matrix": {
+                "Matrix_1_Name": "Phase A (BCC1)",
+                "Matrix_1_Code": 7,
+                "Matrix_2_Name": "Phase C (BCC2)",
+                "Matrix_2_Code": 7,
+                "Matrix_3_Name": "None",
+                "Matrix_3_Code": 0
+            },
+            "First_Precipitate": {
+                "Precipitate_Name": "Phase B — Ta-rich Laves secondary phase",
+                "Classification_Code": 11,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "W 6.0, Mo 2.2, V 8.1, Cr 7.2, Ta 76.5 at.%",
+                "Morphology": "Black round segregated phase accommodated inside interdendritic Phase C"
+            },
+            "Second_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Third_Precipitate": {
+                "Precipitate_Name": "None",
+                "Classification_Code": 0,
+                "Precipitate_Size_nm": "Not Reported",
+                "Precipitate_Volume_Percentage": "Not Reported",
+                "Precipitate_Chemical_Composition_at%": "Not Reported",
+                "Morphology": "Not Reported"
+            },
+            "Microstructural_Features": {
+                "Grain_Size_nm": "Not Reported",
+                "Grain_Aspect_Ratio": "Not Reported",
+                "Grain_Boundary_Density_per_m": "Not Reported",
+                "Texture_Coefficient_or_Intensity": "Not Reported",
+                "Void_Size_nm": "Not Reported",
+                "Void_Density_or_Porosity": "Not Reported",
+                "Void_Aspect_Ratio": "Not Reported",
+                "Point_Defect_Density": "Not Reported",
+                "Dislocation_Density_per_m2": "Not Reported",
+                "Stacking_Fault_Density_per_m": "Not Reported",
+                "Twin_Boundary_Density_per_m": "Not Reported",
+                "Twin_Volume_Fraction": "Not Reported",
+                "Shear_Band_Volume_Fraction": "Not Reported",
+                "Kink_Band_Volume_Fraction": "Not Reported",
+                "Chemical_Short_Range_Order": "Not Reported",
+                "Lattice_Distortion": "Not Reported"
+            },
+            "Figure_Derived_Fields": [],
+            "Microstructure_Source_Text": "This is the cut and polished sample derived from the ingot heat-treated at 900 °C for 48 h. Section 4.2.1, page 8 identifies dendritic Phase A, interdendritic Phase C, and black round Phase B segregated inside C. Section 4.2.2 identifies A as major BCC1, C as minor BCC2, and B as a minor Ta-rich Laves phase. The Laves phase is retained in the first secondary-phase/precipitate slot to represent the reported dispersed phase; its reported origin is segregation, and a precipitation mechanism is not established. No additional dispersed phase is identified. Table 5, page 10 gives average EDS compositions in at.%: A, W 52.6, Mo 24.9, V 3.4, Cr 2.2, Ta 16.9; B, W 6.0, Mo 2.2, V 8.1, Cr 7.2, Ta 76.5; C, W 17.2, Mo 23.3, V 11.3, Cr 15.3, Ta 32.9. These local phase compositions are not the overall specimen composition. Section 4.2.1 explicitly reports approximately 86%, 4% and 9% as area percentages for A, B and C; they are not entered as volume fractions or normalized. BCC1 and BCC2 lattice parameters are 3.05 Å and 2.85 Å. Small pores and a small BCC1 lattice contraction are reported without quantitative porosity, pore size or lattice-distortion magnitude. Section 4.2.3, page 11 separately reports post-indentation small cracks in Phase B and no detected cracks in A or C; these are test-induced damage observations, not initial grain or defect measurements. Powder particle and crystallite sizes are excluded. All extracted phase and damage information is stated in text or Table 5; no dimensions, fractions or additional features are independently measured from images."
+        },
+        "properties": {
+            "Records": [
+                {
+                    "Testing_Conditions": {
+                        "Temperature_Category": "Not Reported",
+                        "Testing_Temperature_C": "Not Reported",
+                        "Loading_Mode": "Indentation — Vickers microhardness",
+                        "Strain_Rate_per_s": "Not Reported",
+                        "Testing_Standard": "Not Reported"
+                    },
+                    "Specimen_Geometry": {
+                        "Gauge_Length_mm": "Not Reported",
+                        "Gauge_Diameter_mm": "Not Reported",
+                        "Gauge_Width_mm": "Not Reported",
+                        "Gauge_Thickness_mm": "Not Reported",
+                        "Total_Specimen_Length_mm": "Not Reported",
+                        "Compression_Indentation_Specimen_Diameter_mm": "Not Reported",
+                        "Compression_Specimen_Height_mm": "Not Reported",
+                        "Height_to_Diameter_Aspect_Ratio": "Not Reported",
+                        "Other_Specimen_Dimensions": "Not Reported"
+                    },
+                    "Mechanical_Properties": {
+                        "Strength": {
+                            "Ultimate_Tensile_Strength_MPa": "Not Reported",
+                            "Ultimate_Compressive_Strength_MPa": "Not Reported",
+                            "Ultimate_Shear_Strength_MPa": "Not Reported",
+                            "Ultimate_Torsional_Strength_MPa": "Not Reported",
+                            "Tensile_Yield_Strength_MPa": "Not Reported",
+                            "Compressive_Yield_Strength_MPa": "Not Reported",
+                            "Shear_Yield_Strength_MPa": "Not Reported",
+                            "Torsional_Yield_Strength_MPa": "Not Reported",
+                            "Hardness_HV": "773 ± 20 HV0.5"
+                        },
+                        "Ductility": {
+                            "Tensile_Ductility_%": "Not Reported",
+                            "Compressive_Ductility_%": "Not Reported",
+                            "Shear_Ductility_%": "Not Reported",
+                            "Torsional_Ductility_%": "Not Reported",
+                            "Elongation_%": "Not Reported",
+                            "Reduction_in_Area_%": "Not Reported",
+                            "Strain_Hardening_Exponent": "Not Reported",
+                            "Strain_Rate_Sensitivity_Exponent": "Not Reported"
+                        },
+                        "Elasticity": {
+                            "Youngs_Modulus_GPa": "Not Reported",
+                            "Shear_Modulus_GPa": "Not Reported",
+                            "Bulk_Modulus_GPa": "Not Reported",
+                            "Torsional_Modulus_GPa": "Not Reported",
+                            "Poissons_Ratio": "Not Reported",
+                            "Elastic_Constants": "Not Reported",
+                            "Elastic_Limit_MPa": "Not Reported"
+                        },
+                        "Fracture": {
+                            "Fracture_Toughness_MPa_m0.5": "Not Reported",
+                            "Critical_Stress_Intensity_Factor_MPa_m0.5": "Not Reported",
+                            "J_Integral_Fracture_Toughness_J_per_m2": "Not Reported",
+                            "Crack_Growth_Resistance_J_per_m2": "Not Reported",
+                            "Impact_Toughness": "Not Reported",
+                            "Work_of_Fracture_J_per_m2": "Not Reported"
+                        },
+                        "Fatigue": {
+                            "Fatigue_Life_cycles": "Not Reported",
+                            "Fatigue_Strength_MPa": "Not Reported",
+                            "Fatigue_Limit_MPa": "Not Reported",
+                            "Fatigue_Crack_Growth_Rate_m_per_cycle": "Not Reported",
+                            "Fatigue_Threshold_SIF_MPa_m0.5": "Not Reported",
+                            "Paris_Law_Exponent": "Not Reported",
+                            "Coffin_Manson_Fatigue_Ductility_Coefficient": "Not Reported"
+                        },
+                        "Creep": {
+                            "Creep_Rate_per_s": "Not Reported",
+                            "Creep_Rupture_Life_hr": "Not Reported",
+                            "Creep_Rupture_Strength_MPa": "Not Reported",
+                            "Creep_Strain_at_Rupture_%": "Not Reported",
+                            "Creep_Exponent": "Not Reported"
+                        }
+                    },
+                    "Plastic_Deformation_Mechanism": {
+                        "Primary_Mechanism_Name": "Not Reported",
+                        "Primary_Mechanism_Code": null,
+                        "Secondary_Mechanism_Name": "Not Reported",
+                        "Secondary_Mechanism_Code": null,
+                        "Tertiary_Mechanism_Name": "Not Reported",
+                        "Tertiary_Mechanism_Code": null,
+                        "Mechanism_Activation_Sequence": "Not Reported",
+                        "Characterization_Methods": "Not Reported",
+                        "In_Situ_Characterization": "Not Reported"
+                    },
+                    "Figure_Derived_Fields": []
+                }
+            ],
+            "Properties_Mechanism_Source_Text": "This record concerns Vickers microhardness of the cut and polished heat-treated ingot-derived specimen. Section 3, page 3 reports a MVH-S Auto, Omni Tech, India Vickers microhardness tester, a 500 g load and a 15 s dwell. Section 4.2.3, page 11 states that overall hardness was averaged over 10 readings. Table 6, page 12 reports overall hardness 773 ± 20 HV0.5 and local phase hardnesses: A (BCC1), 802 ± 16 HV0.5; B (Ta-rich), 396 ± 52 HV0.5; C (BCC2), 670 ± 32 HV0.5. The phase-specific values are retained here as local hardness results, not substituted for the overall-material hardness. No separate test condition or specimen geometry is stated for these local measurements. Indentation temperature is not explicitly reported; the room-temperature statement for compression is not transferred. Section 4.2.3 reports small cracks in B and no detected cracks in A or C after indentation. The authors qualitatively associate the latter with enhanced ductility, but provide no numerical ductility or identified plastic deformation mechanism. Hardness explanations based on W/Mo content and BCC phases are not plastic strain-accommodation mechanisms. Compression results and cylindrical compression geometry are excluded from this indentation record. All numerical values and damage observations are stated in text or Table 6. Fig. 13 supplies no additional extracted value, and no indent dimensions or crack lengths are measured from it."
+        },
+        "figure_check": [
+            {
+                "where": "composition_processing",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "microstructure",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            },
+            {
+                "where": "properties/Records/0",
+                "annotated": 0,
+                "read_from_plot": 0,
+                "unresolved": [],
+                "ambiguous": [],
+                "listed_but_not_reported": [],
+                "bad_type": []
+            }
+        ]
+    }
+}
