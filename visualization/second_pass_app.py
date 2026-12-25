@@ -11,7 +11,7 @@ from smart_widgets import render_field_widget
 from review_validation import validate_paper
 from templates import new_material, new_testing_record
 from second_pass_core import read_handoff, encode
-from second_pass_workflow import initialize, review_rows, pending_rows, transform, apply_decision, migrate_draft, RESOLVED, REVIEW_POLICY
+from second_pass_workflow import initialize, review_rows, pending_rows, transform, apply_decision, migrate_draft, review_progress, TARGET, RESOLVED, REVIEW_POLICY
 
 user = require_role("admin", "expert")
 reviewer_id = user.get("reviewer_id") or user.get("account_id") or user["email"]
@@ -91,11 +91,15 @@ with st.sidebar.expander("Manage Materials / Testing Records"):
 
 rows = review_rows(draft)
 remaining = pending_rows(draft)
-targets = [r for r in rows if r["first_status"] != "New"]
-st.progress((len(targets)-len(remaining))/len(targets) if targets else 1.0)
-st.caption(f"Second-pass accepted or resolved: {len(targets)-len(remaining)}/{len(targets)} | Requires review: {len(remaining)}")
-st.caption(f"A-Verified fields accepted by default: {sum(r['first_status']=='Verified' and r['status']=='Accepted' for r in rows)}")
-st.caption(f"B-added fields accepted directly: {len(rows)-len(targets)}")
+progress = review_progress(draft)
+total = progress["required_total"]
+resolved = progress["required_resolved"]
+st.progress(resolved / total if total else 1.0)
+st.caption(f"Mandatory second-pass review: {resolved}/{total} completed | Remaining: {total-resolved}")
+st.caption(f"A-Verified fields accepted by default: {progress['default_accepted']} (editable under Verified or All Fields)")
+if progress["optional_unresolved"]:
+    st.warning(f"{progress['optional_unresolved']} optional Verified fields were reopened and must be resolved before submission.")
+st.caption(f"B-added fields accepted directly: {progress['new_accepted']}")
 if remaining:
     with st.expander("Fields still requiring confirmation"):
         st.dataframe(pd.DataFrame([{"Field":r["field"],"First-pass status":r["first_status"],"Second-pass status":r["status"]} for r in remaining]), hide_index=True)
@@ -122,11 +126,14 @@ with right:
             inputs=[]
             for i,row in enumerate(groups[group]):
                 show_status_highlight(row["path"][-1],row["first_status"])
-                st.caption(f"Expert A: {row['first_status']} | Second pass: {row['status']} | Current saved value")
+                policy_label = ("Required review" if row["first_status"] in TARGET
+                                else "Optional review" if row["first_status"] == "Verified"
+                                else "Added by Expert B")
+                st.caption(f"Expert A: {row['first_status']} | Second pass: {row['status']} | {policy_label}")
                 st.text(display_value(row["value"]))
                 raw = render_field_widget(row["path"],row["value"],f"value_{token}_{i}")
                 options=["Pending","Verified","Corrected","Uncertain"]
-                if row["first_status"] == "Verified":
+                if row["first_status"] == "Verified" and row["status"] == "Accepted":
                     options.insert(0,"Accepted")
                 if row["first_status"] == "New":
                     st.caption("Accepted directly by Expert B — no review status required.")
@@ -159,7 +166,7 @@ if issues:
     st.dataframe(pd.DataFrame(issues),hide_index=True)
 errors=[x for x in issues if x["Level"]=="Error"]
 if remaining:
-    st.warning("Resolve every required field before finalizing. Uncertain is unresolved in the second pass.")
+    st.warning("Resolve every mandatory field and any reopened optional field before finalizing. Pending and Uncertain are unresolved in the second pass.")
 confirmed=st.checkbox("I confirm the saved second-pass review, structural changes and validation warnings. A's Verified fields are accepted by default; Corrected and Uncertain require review.",key=f"confirm_{key}_{revision}_{REVIEW_POLICY}")
 if st.button("Submit Final Ground Truth",type="primary",disabled=bool(remaining or errors) or not confirmed):
     current=store.find_one({"_id":key,"revision":revision})

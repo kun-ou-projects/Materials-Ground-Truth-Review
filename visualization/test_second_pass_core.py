@@ -3,8 +3,8 @@ import copy
 import unittest
 from jsonschema import Draft202012Validator
 from review_scope import scoped_rows, scoped_material_schema, in_scope
-from second_pass_core import build_handoff, read_handoff, status_counts, encode
-from second_pass_workflow import field_id, initialize, review_rows, pending_rows, transform, apply_decision, migrate_draft, REVIEW_POLICY
+from second_pass_core import build_handoff, read_handoff, status_counts, encode, target_rows, candidate_data, unresolved_keys
+from second_pass_workflow import field_id, initialize, review_rows, pending_rows, transform, apply_decision, migrate_draft, review_progress, REVIEW_POLICY
 from evaluation import evaluate_paper, calculate_metrics
 from evaluation_config import EVALUATION_VERSION
 from final_exchange import make_final_package, parse_final_package, data_hash, replay_alignment
@@ -153,5 +153,77 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual({r['key'] for r in pending_rows(migrated)},{self.strength1})
         self.assertEqual(migrated['decisions'][self.strength0]['status'],'Verified')
         self.assertEqual(migrate_draft(migrated),migrated)
+
+    def test_mandatory_progress_excludes_default_verified(self):
+        initial = review_progress(self.draft)
+        self.assertEqual(initial['required_total'], 2)
+        self.assertEqual(initial['required_resolved'], 0)
+        self.assertGreater(initial['default_accepted'], 0)
+        first = apply_decision(self.draft, self.strength1, 700, 'Verified', '')
+        self.assertEqual(review_progress(first)['required_resolved'], 1)
+        unsure = apply_decision(first, self.strength0, 600, 'Uncertain', 'Need evidence')
+        self.assertEqual(review_progress(unsure)['required_resolved'], 1)
+        self.assertEqual({r['key'] for r in pending_rows(unsure)}, {self.strength0})
+        with self.assertRaises(ValueError):
+            apply_decision(first, self.strength0, 600, 'Accepted', '')
+        final = apply_decision(unsure, self.strength0, 600, 'Verified', '')
+        self.assertEqual(review_progress(final)['required_resolved'], 2)
+        self.assertFalse(pending_rows(final))
+
+    def test_verified_reopened_optional_blocks_until_resolved(self):
+        optional = apply_decision(self.draft, self.matrix, 'BCC', 'Uncertain', 'Check figure')
+        self.assertEqual(review_progress(optional)['optional_unresolved'], 1)
+        self.assertIn(self.matrix, {r['key'] for r in pending_rows(optional)})
+        corrected = apply_decision(optional, self.matrix, 'FCC', 'Corrected', 'Figure 2')
+        self.assertEqual(review_progress(corrected)['optional_unresolved'], 0)
+        self.assertEqual(review_progress(corrected)['required_resolved'], 0)
+        with self.assertRaises(ValueError):
+            apply_decision(corrected, self.matrix, 'FCC', 'Accepted', '')
+
+    def test_core_optional_edit_and_required_scope(self):
+        self.assertEqual({r['key'] for r in target_rows(self.manifest)}, {self.strength0, self.strength1})
+        self.assertEqual(set(unresolved_keys(self.manifest, {})), {self.strength0, self.strength1})
+        decisions = {
+            self.strength0: {'status':'Verified','value':600},
+            self.strength1: {'status':'Verified','value':700},
+            self.matrix: {'status':'Corrected','value':'FCC'},
+        }
+        self.assertFalse(unresolved_keys(self.manifest, decisions))
+        self.assertEqual(candidate_data(self.manifest, decisions)['M']['microstructure']['Matrix']['Matrix_1_Name'], 'FCC')
+        decisions[self.strength1] = {'status':'Accepted','value':700}
+        self.assertEqual(unresolved_keys(self.manifest, decisions), [self.strength1])
+        with self.assertRaises(ValueError):
+            candidate_data(self.manifest, decisions)
+
+    def test_importer_rejects_default_acceptance_on_mandatory_fields(self):
+        final = self.draft
+        for row in pending_rows(final):
+            final = apply_decision(final, row['key'], row['value'], 'Verified', '')
+        doc = {'paper_id':'P','review_mode':'sequential_two_pass','review_policy':REVIEW_POLICY,
+               'first_pass':self.manifest,'source_id':data_hash(self.manifest),'original_data':self.data,
+               'ground_truth':final['data'],'second_reviewer_id':'expert_b','second_reviewer':'local:expert_b',
+               'second_pass_revision':1,'first_status_after_structure':final['first'],
+               'second_pass_decisions':final['decisions'],'structure_history':[]}
+        for key in (self.strength0, self.strength1):
+            invalid = copy.deepcopy(doc)
+            invalid['second_pass_decisions'][key] = {'status':'Accepted','note':''}
+            with self.assertRaises(ValueError):
+                parse_final_package(make_final_package(invalid))
+        # An old unmarked package may not bypass mandatory review.
+        invalid = copy.deepcopy(doc)
+        invalid.pop('review_policy')
+        invalid['second_pass_decisions'].pop(self.strength1)
+        with self.assertRaises(ValueError):
+            parse_final_package(make_final_package(invalid))
+        restored,_ = parse_final_package(make_final_package(doc))
+        self.assertNotIn(self.matrix, restored['second_pass_decisions'])
+
+    def test_all_verified_needs_no_manual_review(self):
+        manifest = copy.deepcopy(self.manifest)
+        manifest['field_statuses'] = dict.fromkeys(manifest['field_statuses'], 'Verified')
+        draft = initialize(manifest)
+        self.assertEqual(review_progress(draft)['required_total'], 0)
+        self.assertFalse(pending_rows(draft))
+        self.assertEqual(review_progress(draft)['default_accepted'], len(review_rows(draft)))
 
 if __name__=='__main__':unittest.main()

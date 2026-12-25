@@ -14,7 +14,9 @@ def effective_status(first, decision=None):
     status = (decision or {}).get("status")
     if status == "Accepted" and first != "Verified":
         return "Pending"
-    return status or ("Accepted" if first == "Verified" else "Pending")
+    if status is None:
+        return "Accepted" if first == "Verified" else "Pending"
+    return status if status in {"Pending", "Verified", "Corrected", "Uncertain", "Accepted"} else "Pending"
 
 
 def migrate_draft(draft):
@@ -58,6 +60,20 @@ def review_rows(draft):
         result.append({**row, "key": key, "first_status": first,
                        "status": effective_status(first, draft["decisions"].get(key))})
     return sorted(result, key=lambda r: {"Uncertain": 0, "Corrected": 1, "Verified": 2, "New": 3}.get(r["first_status"], 4))
+
+
+def review_progress(draft):
+    """Count mandatory fields separately from optional A-Verified fields."""
+    rows = review_rows(draft)
+    required = [r for r in rows if r["first_status"] in TARGET]
+    optional = [r for r in rows if r["first_status"] == "Verified"]
+    return {
+        "required_total": len(required),
+        "required_resolved": sum(r["status"] in RESOLVED for r in required),
+        "default_accepted": sum(r["status"] == "Accepted" for r in optional),
+        "optional_unresolved": sum(r["status"] not in RESOLVED for r in optional),
+        "new_accepted": sum(r["first_status"] == "New" for r in rows),
+    }
 
 
 def pending_rows(draft):
@@ -131,6 +147,8 @@ def apply_decision(draft, key, value, status, note):
             raise ValueError("Only first-pass Verified fields may be accepted by default.")
         if changed:
             status = "Corrected"
+        elif (draft["decisions"].get(key, {}).get("status") not in (None, "Accepted")):
+            raise ValueError("This field has been reviewed by B. Select Verified to confirm the saved value.")
         elif key not in draft["decisions"] and not note.strip():
             return copy.deepcopy(draft)
     if status not in {"Pending", "Verified", "Corrected", "Uncertain", "Accepted"}:

@@ -764,7 +764,11 @@ first_counts = status_counts(working_data, field_statuses)
 if first_remaining:
     st.warning(f"{len(first_remaining)} fields still require first-pass review.")
 else:
-    st.success(f"First pass complete. Second reviewer will check {first_counts['Uncertain']} Uncertain and {first_counts['Verified']} Verified fields.")
+    st.success(
+        f"First pass complete. Expert B must review {first_counts['Corrected']} Corrected "
+        f"and {first_counts['Uncertain']} Uncertain fields. "
+        f"{first_counts['Verified']} Verified fields are accepted by default and remain editable."
+    )
     if not errors and warnings_confirmed:
         saved_review = collection.find_one({"paper_id": paper_id})
         if (saved_review is not None and saved_review.get("revision") == review["revision"]

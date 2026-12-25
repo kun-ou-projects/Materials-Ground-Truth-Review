@@ -32,3 +32,6 @@ mongo_data/
 # Operating system
 .DS_Store
 Thumbs.db*:Zone.Identifier
+
+# Windows download metadata
+*:Zone.Identifier

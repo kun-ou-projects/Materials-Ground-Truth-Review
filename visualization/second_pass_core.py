@@ -4,11 +4,9 @@ import hashlib
 import io
 import json
 import zipfile
-from second_pass_workflow import field_id, set_nested_value
+from second_pass_workflow import field_id, set_nested_value, effective_status, TARGET, RESOLVED
 from review_scope import scoped_rows
 
-TARGET = {"Uncertain", "Corrected"}
-RESOLVED = {"Verified", "Corrected"}
 FIRST = TARGET | {"Verified"}
 
 
@@ -28,14 +26,19 @@ def status_counts(data, statuses):
     return counts
 
 
-def target_rows(manifest):
+def reviewable_rows(manifest):
     result = []
     for row in scoped_rows(manifest["reviewed_data"]):
         key = field_id(row["path"])
         status = manifest["field_statuses"][key]
-        if status in TARGET:
+        if status in FIRST:
             result.append({**row, "key": key, "first_status": status})
-    return sorted(result, key=lambda row: row["first_status"] != "Uncertain")
+    return sorted(result, key=lambda row: {"Uncertain": 0, "Corrected": 1, "Verified": 2}[row["first_status"]])
+
+
+def target_rows(manifest):
+    """Mandatory review only; optional Verified fields remain editable."""
+    return [row for row in reviewable_rows(manifest) if row["first_status"] in TARGET]
 
 
 def build_handoff(paper_id, reviewer_id, reviewer, revision, original, reviewed, statuses, pdf):
@@ -85,19 +88,21 @@ def read_handoff(raw):
 
 def candidate_data(manifest, decisions):
     data = copy.deepcopy(manifest["reviewed_data"])
-    targets = {row["key"]: row for row in target_rows(manifest)}
+    targets = {row["key"]: row for row in reviewable_rows(manifest)}
     if set(decisions) - set(targets):
         raise ValueError("Decision outside assigned review scope.")
     for key, decision in decisions.items():
         row = targets[key]
         status = decision["status"]
-        if status not in FIRST:
+        if status not in FIRST | {"Accepted", "Pending"}:
             raise ValueError("Invalid second-pass decision.")
+        if status == "Accepted" and row["first_status"] != "Verified":
+            raise ValueError("Only A-Verified fields may be accepted by default.")
         value = decision["value"]
         if (isinstance(value, (dict, list)) and value) or ((isinstance(value, (dict, list)) or isinstance(row["value"], (dict, list))) and type(value) is not type(row["value"])):
             raise ValueError("Structural changes require administrator review.")
         changed = encode(value) != encode(row["value"])
-        if status == "Verified" and changed:
+        if status in {"Verified", "Accepted", "Pending", "Uncertain"} and changed:
             raise ValueError("Use Corrected when changing a value.")
         if status == "Corrected" and not changed:
             raise ValueError("Use Verified when keeping the first-pass value.")
@@ -106,4 +111,5 @@ def candidate_data(manifest, decisions):
 
 
 def unresolved_keys(manifest, decisions):
-    return [row["key"] for row in target_rows(manifest) if decisions.get(row["key"], {}).get("status") not in RESOLVED]
+    return [row["key"] for row in reviewable_rows(manifest)
+            if effective_status(row["first_status"], decisions.get(row["key"])) not in RESOLVED]

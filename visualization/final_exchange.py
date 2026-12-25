@@ -83,22 +83,18 @@ def parse_final_package(raw):
     keys={field_id(r['path']) for r in scoped_rows(data)}
     if not keys or set(first)-keys or set(decisions)-keys:
         raise ValueError('Invalid final status paths.')
+    if doc.get('review_policy') not in (None, REVIEW_POLICY):
+        raise ValueError('Unsupported review policy.')
     for k in keys:
         # Fields added by B have no first-pass status and are accepted directly.
         if k not in first:
             continue
         if first[k] not in {'Verified', 'Corrected', 'Uncertain'}:
             raise ValueError('Invalid first-pass status.')
-        if doc.get('review_policy') == REVIEW_POLICY:
-            if effective_status(first[k], decisions.get(k)) not in RESOLVED:
-                raise ValueError('Unresolved second-pass field.')
-        elif doc.get('review_policy') is None:
-            # Historical packages retain the rules under which they were finalized.
-            if first[k] != 'Corrected' or k in decisions:
-                if decisions.get(k,{}).get('status') not in {'Verified', 'Corrected'}:
-                    raise ValueError('Unresolved legacy second-pass field.')
-        else:
-            raise ValueError('Unsupported review policy.')
+        # Apply the current mandatory review policy also to newly imported
+        # legacy packages. A missing policy marker must not waive review.
+        if effective_status(first[k], decisions.get(k)) not in RESOLVED:
+            raise ValueError('Unresolved second-pass field. Expert B must explicitly review Corrected and Uncertain fields.')
     clean={k:v for k,v in doc.items() if k not in {'_id','reviewed_at','imported_at','imported_by'}}
     ev=evaluation_from_package(clean,body['evaluation']) if 'evaluation' in body else None
     return clean,ev
