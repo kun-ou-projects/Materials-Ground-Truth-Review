@@ -45,11 +45,11 @@ services:
 
       AUTH_MODE: "local"
 
-      LOCAL_ROLE: "${LOCAL_ROLE:-admin}"
+      LOCAL_ROLE: "admin"
 
-      LOCAL_REVIEWER_ID: "${LOCAL_REVIEWER_ID:-admin}"
+      LOCAL_REVIEWER_ID: "admin"
 
-      LOCAL_USER_NAME: "${LOCAL_USER_NAME:-Project Administrator}"
+      LOCAL_USER_NAME: "Project Administrator"
     volumes:
 
       - ./papers:/app/papers

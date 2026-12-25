@@ -2,6 +2,12 @@ services:
   app:
     ports: !override
       - "127.0.0.1:8502:8501"
+    environment:
+      AUTH_MODE: "local"
+      LOCAL_ROLE: "expert"
+      LOCAL_REVIEWER_ID: "expert_a"
+      LOCAL_USER_NAME: "Expert A"
+
     volumes:
       - ./local_test/expert_a/papers:/app/papers
       - ./local_test/expert_a/results:/app/new_prompt/results
